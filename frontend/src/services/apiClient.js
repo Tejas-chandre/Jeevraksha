@@ -1,6 +1,4 @@
-const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:5001/api').replace(/\/$/, '');
-
-let accessToken = null;
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || 'https://jeevraksha-0i6s.onrender.com/api').replace(/\/$/, '');let accessToken = null;
 let refreshPromise = null;
 
 export const setAccessToken = (token) => {

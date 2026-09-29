@@ -13,7 +13,7 @@ import {
     Sparkles,
 } from "lucide-react";
 
-const API_URL = "http://localhost:5001/api/ai/chat";
+const API_URL = `${import.meta.env.VITE_API_BASE_URL}/ai/chat`;
 
 export default function FAQChatbot() {
     const [open, setOpen] = useState(false);
