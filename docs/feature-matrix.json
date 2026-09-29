@@ -1,0 +1,258 @@
+{
+  "generatedFor": "JeevRaksha 2.0 final release",
+  "evidencePolicy": "IMPLEMENTED is reserved for DB-backed end-to-end verified workflow. Environment-blocked E2E features remain partial/simulated/integration-ready.",
+  "features": [
+    {
+      "featureNumber": 1,
+      "featureName": "Animal Health Fingerprint",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "First-class fingerprint service aggregates animal/case/vaccination/treatment/telemetry/risk context; connected to case/Vet UI.",
+      "limitation": "MongoDB E2E blocked in release environment."
+    },
+    {
+      "featureNumber": 2,
+      "featureName": "Rolling Baseline Engine",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Telemetry baseline service calculates rolling signal statistics and insufficiency states.",
+      "limitation": "DB-backed runtime not verified here."
+    },
+    {
+      "featureNumber": 3,
+      "featureName": "Sensor Telemetry + Simulator",
+      "status": "SIMULATED",
+      "evidence": "Real ingestion contract/device association plus restricted System simulator feeds the same telemetry service.",
+      "limitation": "No physical hardware deployment verified."
+    },
+    {
+      "featureNumber": 4,
+      "featureName": "Signal Fusion Risk Engine",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Hybrid rule/statistical/knowledge/adaptor risk service stores contributing evidence and can triage canonical Case.",
+      "limitation": "No validated disease-risk ML model; DB E2E blocked."
+    },
+    {
+      "featureNumber": 5,
+      "featureName": "Explainable Risk/Triage",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Risk results expose evidence, missing evidence, confidence and next action; Vet case UI consumes risk.",
+      "limitation": "DB E2E blocked."
+    },
+    {
+      "featureNumber": 6,
+      "featureName": "Disease Knowledge Base",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Structured model/admin service and DRAFT starter seed covers project species.",
+      "limitation": "Starter content requires veterinary/authority review before production."
+    },
+    {
+      "featureNumber": 7,
+      "featureName": "Computer Vision Screening",
+      "status": "INTEGRATION-READY",
+      "evidence": "Evidence-authorized CV adapter boundary and safe failure state exist.",
+      "limitation": "Validated deployable CV model unavailable."
+    },
+    {
+      "featureNumber": 8,
+      "featureName": "Confidence/Inconclusive Safety Gate",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Risk/model adapters support INCONCLUSIVE and MODEL_UNAVAILABLE rather than forced diagnosis.",
+      "limitation": "End-to-end persistence not DB-verified here."
+    },
+    {
+      "featureNumber": 9,
+      "featureName": "Individual\u2192Farm\u2192Village\u2192Block\u2192District",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Canonical geography and hierarchy aggregation services/API exist.",
+      "limitation": "DB aggregation E2E blocked."
+    },
+    {
+      "featureNumber": 10,
+      "featureName": "Spatial Cluster Detection",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Time/distance cluster service and persisted Cluster model feed GIS/alerts/risk context.",
+      "limitation": "Real-data DB execution not verified here."
+    },
+    {
+      "featureNumber": 11,
+      "featureName": "Exposure Network",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Exposure model/service validates referenced case access and supports actual recorded relationships.",
+      "limitation": "No fabricated movement; UI is limited."
+    },
+    {
+      "featureNumber": 12,
+      "featureName": "Risk Heatmap/GIS",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Government existing map consumes v2 GeoJSON/canonical geographic data.",
+      "limitation": "Final heat-map redesign intentionally deferred."
+    },
+    {
+      "featureNumber": 13,
+      "featureName": "Early-Warning Statistical Engine",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Statistical early-warning service/model supports report trend signals and alert integration.",
+      "limitation": "Historical DB-series E2E not verified."
+    },
+    {
+      "featureNumber": 14,
+      "featureName": "Weather Intelligence",
+      "status": "SIMULATED",
+      "evidence": "Deterministic cached weather adapter provides contextual covariates and explicit SIMULATED status.",
+      "limitation": "No live provider integration."
+    },
+    {
+      "featureNumber": 15,
+      "featureName": "Regional Risk Score",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Regional scoring/aggregation service returns risk and contributing metrics.",
+      "limitation": "DB-backed validation blocked."
+    },
+    {
+      "featureNumber": 16,
+      "featureName": "Alert & Escalation Engine",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "First-class Alert model/service supports severity, recipients, acknowledgement, resolution and dedupe.",
+      "limitation": "SLA timer/external delivery not fully production-verified."
+    },
+    {
+      "featureNumber": 17,
+      "featureName": "Officer/Vet Verification Loop",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Canonical verification service/Vet workflow supports human decision and audit.",
+      "limitation": "Authenticated DB E2E blocked."
+    },
+    {
+      "featureNumber": 18,
+      "featureName": "Outbreak Simulation/Digital Drill",
+      "status": "SIMULATED",
+      "evidence": "Restricted demo orchestration uses production domain services and synthetic data.",
+      "limitation": "Not a real outbreak or hardware feed."
+    },
+    {
+      "featureNumber": 19,
+      "featureName": "Case Escalation & Timeline",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Atomic canonical IDs, strict transitionCase lifecycle, shared timeline and compatibility projection implemented.",
+      "limitation": "Full MongoDB role-to-role acceptance blocked by environment."
+    },
+    {
+      "featureNumber": 20,
+      "featureName": "Sample Barcode + Chain of Custody",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Case-scoped atomic sample IDs, barcode SVG, custody sequence/role validation and canonical Case transitions.",
+      "limitation": "MongoDB E2E blocked."
+    },
+    {
+      "featureNumber": 21,
+      "featureName": "Lab Result Feedback",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "First-class LabResult links Sample/Case, advances via transitionCase, creates HealthEvent/risk update/notifications.",
+      "limitation": "MongoDB E2E blocked."
+    },
+    {
+      "featureNumber": 22,
+      "featureName": "Containment/Movement Restriction",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Government/System containment model/service with case link, status validation and jurisdiction checks.",
+      "limitation": "Planning/recording only; no real legal enforcement."
+    },
+    {
+      "featureNumber": 23,
+      "featureName": "Vaccination Campaign Response",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Campaign model/service validates geography, workers, progress and links canonical cases where applicable.",
+      "limitation": "Coverage workflow DB E2E blocked."
+    },
+    {
+      "featureNumber": 24,
+      "featureName": "Follow-up/Recovery Monitoring",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "First-class FollowUp model/service, scoped listing, updates, notifications and controlled case progression.",
+      "limitation": "MongoDB E2E blocked."
+    },
+    {
+      "featureNumber": 25,
+      "featureName": "Offline-First Capture & Sync",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "IndexedDB health-report queue + clientSubmissionId + retry/idempotent backend sync.",
+      "limitation": "Scope is selected capture flows, not entire website; browser+DB E2E not run here."
+    },
+    {
+      "featureNumber": 26,
+      "featureName": "Multilingual UI/Disease Content",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Existing language context persists language selection; starter disease/advisory fields include localized content where curated.",
+      "limitation": "Not every newly added v2 string is translated."
+    },
+    {
+      "featureNumber": 27,
+      "featureName": "Voice/IVR Reporting",
+      "status": "SIMULATED",
+      "evidence": "Restricted common-pipeline IVR simulator plus legacy limited endpoint exists.",
+      "limitation": "No live telephony provider verified."
+    },
+    {
+      "featureNumber": 28,
+      "featureName": "WhatsApp/Assisted Channel",
+      "status": "SIMULATED",
+      "evidence": "Persisted conversation/message models and restricted simulator feed common Case/event/evidence context.",
+      "limitation": "No live Meta Cloud API credentials/verification."
+    },
+    {
+      "featureNumber": 29,
+      "featureName": "Digital Advisory & Tele-vet",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Case/species/risk-aware advisory/assistance paths preserve human-vet responsibility.",
+      "limitation": "AI/external tele-vet provider features depend on configuration."
+    },
+    {
+      "featureNumber": 30,
+      "featureName": "Real-Time Sync/Idempotency",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "SyncEvent/clientSubmissionId paths deduplicate offline/channel/telemetry operations; controlled polling architecture remains.",
+      "limitation": "No production WebSocket/SSE validation."
+    },
+    {
+      "featureNumber": 31,
+      "featureName": "Dairy/Milk Yield Anomaly Surveillance",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "MilkCollection persistence/anomaly service supports observed/expected/deviation context.",
+      "limitation": "Longitudinal DB validation blocked."
+    },
+    {
+      "featureNumber": 32,
+      "featureName": "AMU Monitoring",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Actual repository AMU artifact inference tested; canonical Treatment persists AMU output/compatibility projection.",
+      "limitation": "Artifact/runtime sklearn mismatch warning; DB persistence E2E blocked."
+    },
+    {
+      "featureNumber": 33,
+      "featureName": "MRL + Withdrawal Food-Safety Gate",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Actual MRL artifact inference tested; missing withdrawal cannot become SAFE; Dealer projection scoped.",
+      "limitation": "Artifact/runtime sklearn mismatch warning; DB E2E blocked."
+    },
+    {
+      "featureNumber": 34,
+      "featureName": "Government Command Center & Planning",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Existing Government screens/services consume v2 GIS/data-quality plus surveillance/response APIs.",
+      "limitation": "Some legacy views remain; final heat map deferred."
+    },
+    {
+      "featureNumber": 35,
+      "featureName": "Role-Based Access + Audit Trail",
+      "status": "PARTIALLY IMPLEMENTED",
+      "evidence": "Seven-role permission matrix, object/jurisdiction checks, first-class AuditLog, secure simulator restrictions and unit/static RBAC regression.",
+      "limitation": "Full authenticated MongoDB regression blocked."
+    },
+    {
+      "featureNumber": 36,
+      "featureName": "Integration/Interoperability Layer",
+      "status": "INTEGRATION-READY",
+      "evidence": "Versioned v2 REST/domain adapters and integration status boundaries exist for external services.",
+      "limitation": "Live external credentials/approved integrations unavailable."
+    }
+  ]
+}

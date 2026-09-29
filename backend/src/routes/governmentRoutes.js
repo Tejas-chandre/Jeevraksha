@@ -1,0 +1,21 @@
+const express = require('express');
+const { requireAuth } = require('../middleware/authMiddleware');
+const { requireRoles } = require('../middleware/roleMiddleware');
+const controller = require('../controllers/governmentController');
+
+const router = express.Router();
+router.use(requireAuth);
+router.use(requireRoles('Government Veterinary Authority','government_veterinary_authority','government','support_authority'));
+router.get('/overview', controller.overview);
+router.get('/districts', controller.districts);
+router.get('/surveillance', controller.surveillance);
+router.get('/risk-map', controller.riskMap);
+router.get('/vaccinations', controller.vaccinationPrograms);
+router.get('/treatments', controller.treatments);
+router.get('/laboratory', controller.laboratory);
+router.get('/field-operations', controller.fieldOperations);
+router.get('/mortality', controller.mortality);
+router.get('/advisories', controller.advisories);
+router.get('/reports', controller.reports);
+router.get('/data-quality', controller.dataQuality);
+module.exports = router;

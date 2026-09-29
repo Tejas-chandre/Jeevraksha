@@ -1,0 +1,16 @@
+export { default as GovernmentDashboard } from './GovernmentDashboard';
+export { default as DistrictOverview } from './DistrictOverview';
+export { default as DiseaseSurveillance } from './DiseaseSurveillance';
+export { default as RiskMap } from './RiskMap';
+export { default as VaccinationPrograms } from './VaccinationPrograms';
+export { default as TreatmentStatistics } from './TreatmentStatistics';
+export { default as LaboratoryIntelligence } from './LaboratoryIntelligence';
+export { default as FieldOperations } from './FieldOperations';
+export { default as MortalityLoss } from './MortalityLoss';
+export { default as Advisories } from './Advisories';
+export { default as Reports } from './Reports';
+export { default as DataSourcesQuality } from './DataSourcesQuality';
+export { default as GovernmentProfile } from './GovernmentProfile';
+export { default as GovernmentLayout } from './components/GovernmentLayout';
+export * from './components/GovernmentPrimitives';
+export { default as governmentData } from './services/governmentDataService';

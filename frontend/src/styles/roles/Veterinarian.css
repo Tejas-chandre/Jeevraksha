@@ -1,0 +1,605 @@
+/* ============================================================
+   JEEVRAKSHA VETERINARIAN CLINICAL WORKSPACE STYLES & TOKENS
+   ============================================================ */
+
+:root {
+  --vet-primary: #059669;
+  --vet-primary-dark: #065F46;
+  --vet-primary-light: #ECFDF5;
+  --vet-bg: #F4F7F6;
+  --vet-surface: #FFFFFF;
+  --vet-border: #DDE7E3;
+  --vet-text: #0F172A;
+  --vet-muted: #64748B;
+  --vet-danger: #DC2626;
+  --vet-warning: #D97706;
+  --vet-info: #0284C7;
+  --vet-radius: 16px;
+  --vet-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.farmer-dashboard-layout {
+  background: var(--vet-bg);
+  min-height: 100vh;
+}
+
+/* ------------------------------------------------------------
+   1. HERO SECTION & ACTION STRIP
+   ------------------------------------------------------------ */
+.vet-hero-header-card {
+  border: 1px solid var(--vet-border);
+  border-radius: var(--vet-radius);
+  background: var(--vet-surface);
+  box-shadow: var(--vet-shadow);
+  padding: 18px 24px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.vet-hero-title-area {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.vet-hero-title {
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: var(--vet-text);
+  margin: 0;
+  line-height: 1.25;
+}
+
+.vet-hero-subtitle {
+  font-size: 0.85rem;
+  color: var(--vet-muted);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.vet-badge-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--vet-primary-light);
+  border: 1px solid #A7F3D0;
+  color: var(--vet-primary-dark);
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.vet-badge-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--vet-primary);
+  box-shadow: 0 0 0 2px rgba(5, 150, 105, 0.2);
+}
+
+/* ------------------------------------------------------------
+   2. KPI CARDS GRID & ITEM (PREVENTS TEXT CONCATENATION)
+   ------------------------------------------------------------ */
+.vet-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.vet-kpi-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.vet-kpi-card {
+  background: var(--vet-surface);
+  border: 1.5px solid #E2E8F0;
+  border-radius: var(--vet-radius);
+  padding: 18px;
+  box-shadow: var(--vet-shadow);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 130px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.vet-kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  border-color: var(--vet-primary);
+}
+
+.vet-kpi-card.active-kpi {
+  border-color: var(--vet-primary);
+  background: #F0FDF4;
+  box-shadow: 0 0 0 2px rgba(5, 150, 105, 0.25);
+}
+
+.vet-kpi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.vet-kpi-icon-wrapper {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.vet-kpi-icon-green { background: #ECFDF5; border: 1px solid #A7F3D0; color: #047857; }
+.vet-kpi-icon-amber { background: #FFFBEB; border: 1px solid #FDE68A; color: #B45309; }
+.vet-kpi-icon-sky { background: #F0F9FF; border: 1px solid #BAE6FD; color: #0369A1; }
+.vet-kpi-icon-orange { background: #FFF7ED; border: 1px solid #FFEDD5; color: #C2410C; }
+.vet-kpi-icon-purple { background: #FAF5FF; border: 1px solid #E9D5FF; color: #7E22CE; }
+.vet-kpi-icon-red { background: #FEF2F2; border: 1px solid #FECDD3; color: #991B1B; }
+
+.vet-kpi-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+  line-height: 1.2;
+}
+
+.vet-kpi-value {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--vet-text);
+  line-height: 1.1;
+  margin: 4px 0 6px 0;
+  display: block;
+}
+
+.vet-kpi-subtext {
+  font-size: 0.76rem;
+  color: var(--vet-muted);
+  font-weight: 600;
+  display: block;
+  line-height: 1.3;
+}
+
+/* ------------------------------------------------------------
+   3. FILTER TOOLBAR & ACTIVE CHIPS
+   ------------------------------------------------------------ */
+.vet-filter-panel {
+  background: var(--vet-surface);
+  border: 1px solid #E2E8F0;
+  border-radius: var(--vet-radius);
+  padding: 18px 20px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vet-filter-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.vet-filter-grid-4 {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.vet-search-input-group {
+  position: relative;
+  width: 100%;
+}
+
+.vet-search-input-group input {
+  width: 100%;
+  padding-left: 38px;
+}
+
+.vet-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.95rem;
+  color: #94A3B8;
+  pointer-events: none;
+}
+
+.vet-filter-chips-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-top: 8px;
+  border-top: 1px dashed #E2E8F0;
+}
+
+.vet-filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #F1F5F9;
+  border: 1px solid #CBD5E1;
+  color: #1E293B;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.vet-filter-chip-remove {
+  background: none;
+  border: none;
+  color: var(--vet-muted);
+  font-weight: 800;
+  cursor: pointer;
+  padding: 0;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vet-filter-chip-remove:hover {
+  color: #EF4444;
+}
+
+.vet-chip-clear {
+  background: #FEF2F2;
+  border: 1px solid #FECDD3;
+  color: #991B1B;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.vet-chip-clear:hover {
+  background: #FEE2E2;
+}
+
+/* ------------------------------------------------------------
+   4. DATA TABLES & BADGES
+   ------------------------------------------------------------ */
+.vet-case-table-wrapper {
+  background: var(--vet-surface);
+  border: 1px solid #E2E8F0;
+  border-radius: var(--vet-radius);
+  box-shadow: var(--vet-shadow);
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.vet-case-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.vet-case-table th {
+  background: #F8FAFC;
+  padding: 14px 16px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  border-bottom: 1.5px solid #E2E8F0;
+  user-select: none;
+}
+
+.vet-case-table td {
+  padding: 14px 16px;
+  font-size: 0.86rem;
+  color: #1E293B;
+  border-bottom: 1px solid #F1F5F9;
+  vertical-align: middle;
+}
+
+.vet-case-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.vet-case-table tbody tr:hover {
+  background: #F8FAFC;
+}
+
+/* BADGES */
+.vet-priority-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.vet-priority-critical { background: #FEF2F2; color: #991B1B; border: 1px solid #FECDD3; }
+.vet-priority-high { background: #FFF7ED; color: #C2410C; border: 1px solid #FFEDD5; }
+.vet-priority-medium { background: #FFFBEB; color: #B45309; border: 1px solid #FDE68A; }
+.vet-priority-low { background: #F0FDF4; color: #166534; border: 1px solid #BBF7D0; }
+
+.vet-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.vet-status-new { background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; }
+.vet-status-review { background: #FFFBEB; color: #B45309; border: 1px solid #FDE68A; }
+.vet-status-treatment { background: #ECFDF5; color: #047857; border: 1px solid #A7F3D0; }
+.vet-status-lab { background: #FAF5FF; color: #7E22CE; border: 1px solid #E9D5FF; }
+.vet-status-resolved { background: #F0FDF4; color: #15803D; border: 1px solid #86EFAC; }
+.vet-status-escalated { background: #FEF2F2; color: #B91C1C; border: 1px solid #FCA5A5; }
+
+/* ------------------------------------------------------------
+   5. TAB NAVIGATION & WORKSPACE MODALS
+   ------------------------------------------------------------ */
+.vet-tabs-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid #E2E8F0;
+  background: #F8FAFC;
+  padding: 8px 16px 0 16px;
+  overflow-x: auto;
+}
+
+.vet-tab-button {
+  background: transparent;
+  border: none;
+  border-bottom: 2.5px solid transparent;
+  padding: 10px 14px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--vet-muted);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.vet-tab-button:hover {
+  color: var(--vet-text);
+}
+
+.vet-tab-button.active {
+  color: var(--vet-primary);
+  border-bottom-color: var(--vet-primary);
+  background: var(--vet-surface);
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+/* ------------------------------------------------------------
+   6. SKELETON LOADING & COMPACT EMPTY STATES
+   ------------------------------------------------------------ */
+.vet-skeleton-card {
+  background: linear-gradient(90deg, #F1F5F9 25%, #E2E8F0 50%, #F1F5F9 75%);
+  background-size: 200% 100%;
+  animation: vetSkeletonLoading 1.5s infinite;
+  border-radius: var(--vet-radius);
+  height: 120px;
+}
+
+.vet-skeleton-row {
+  background: linear-gradient(90deg, #F8FAFC 25%, #F1F5F9 50%, #F8FAFC 75%);
+  background-size: 200% 100%;
+  animation: vetSkeletonLoading 1.5s infinite;
+  height: 48px;
+  border-radius: 8px;
+}
+
+@keyframes vetSkeletonLoading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.vet-empty-state-card {
+  background: var(--vet-surface);
+  border: 1px solid #E2E8F0;
+  border-radius: var(--vet-radius);
+  padding: 36px 24px;
+  text-align: center;
+  box-shadow: var(--vet-shadow);
+  margin-bottom: 24px;
+}
+
+/* ------------------------------------------------------------
+   7. RESPONSIVE BREAKPOINTS
+   ------------------------------------------------------------ */
+@media (max-width: 1024px) {
+  .vet-kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .vet-kpi-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .vet-filter-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .vet-filter-grid-4 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .vet-kpi-grid,
+  .vet-kpi-grid-4 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  .vet-filter-grid,
+  .vet-filter-grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .vet-hero-header-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ------------------------------------------------------------
+   8. CLINICAL CASE WORKSPACE STEPPER (RESPONSIVE & NO OVERFLOW)
+   ------------------------------------------------------------ */
+.vet-case-stepper-container {
+  background: #F8FAFC;
+  border-bottom: 1px solid #E2E8F0;
+  padding: 12px 20px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.vet-case-stepper-track {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.vet-case-step-item {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-sizing: border-box;
+}
+
+.vet-case-step-circle {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.vet-case-step-circle.completed {
+  background: #059669;
+  color: #FFFFFF;
+}
+
+.vet-case-step-circle.active {
+  background: #059669;
+  color: #FFFFFF;
+  box-shadow: 0 0 0 2px #A7F3D0;
+}
+
+.vet-case-step-circle.pending {
+  background: #E2E8F0;
+  color: #64748B;
+}
+
+.vet-case-step-label {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.vet-case-step-title {
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.vet-case-step-item.active .vet-case-step-title {
+  color: #065F46;
+  font-weight: 850;
+}
+
+.vet-case-step-item.completed .vet-case-step-title {
+  color: #0F172A;
+}
+
+.vet-case-step-item.pending .vet-case-step-title {
+  color: #64748B;
+  opacity: 0.75;
+}
+
+.vet-case-step-sub {
+  font-size: 0.6rem;
+  font-weight: 800;
+  color: #059669;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.vet-case-step-connector {
+  flex: 1 1 0;
+  height: 2px;
+  background: #E2E8F0;
+  border-radius: 2px;
+  margin: 0 2px;
+  min-width: 4px;
+}
+
+.vet-case-step-connector.completed {
+  background: #059669;
+}
+
+@media (max-width: 900px) {
+  .vet-case-stepper-track {
+    flex-wrap: wrap;
+    gap: 10px 14px;
+  }
+  .vet-case-step-item {
+    flex: 1 1 calc(33.333% - 14px);
+  }
+  .vet-case-step-connector {
+    display: none;
+  }
+}
+
+@media (max-width: 580px) {
+  .vet-case-step-item {
+    flex: 1 1 calc(50% - 10px);
+  }
+  .vet-case-step-title {
+    font-size: 0.7rem;
+  }
+}

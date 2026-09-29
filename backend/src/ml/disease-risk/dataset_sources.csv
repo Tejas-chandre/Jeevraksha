@@ -1,0 +1,5 @@
+source,purpose,status,url
+FAO EMPRES-i,Real animal disease event records,USED,https://gist.github.com/acaiazza-fao/b165a65bb266caef207c589a1948b70f
+ICAR-NIVEDI EpiNet India,Published state-wise livestock disease/species occurrences,USED,https://nivedi.res.in/pdf/epinet/Epinet.India-Vol3%20-Issue%2017-19%20-March-%20May%202016.pdf
+ICAR-NIVEDI NADRES,Indian disease surveillance/forewarning context,REFERENCE,https://nivedi.res.in/Nadres_v2/
+FAO GLW4,"Species coverage reference (buffalo, cattle, chicken, goat, sheep)",REFERENCE,https://data.fao.org/catalog/dataset/e056a913-2a28-454d-ad83-d6ef126bf0ff

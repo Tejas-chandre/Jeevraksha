@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "fiveSpecies": [
+    {
+      "species": "Cattle",
+      "predictedDisease": "FMD",
+      "confidence": 0.374,
+      "risk": "LOW",
+      "telemetryAvailable": false,
+      "top3": [
+        [
+          "FMD",
+          0.3744
+        ],
+        [
+          "AvianInfluenza",
+          0.1634
+        ],
+        [
+          "FootRot",
+          0.0864
+        ]
+      ]
+    },
+    {
+      "species": "Buffalo",
+      "predictedDisease": "FMD",
+      "confidence": 0.182,
+      "risk": "INCONCLUSIVE",
+      "telemetryAvailable": false,
+      "top3": [
+        [
+          "FMD",
+          0.182
+        ],
+        [
+          "Fascioliasis",
+          0.1581
+        ],
+        [
+          "BlackQuarter",
+          0.121
+        ]
+      ]
+    },
+    {
+      "species": "Goat",
+      "predictedDisease": "Enterotoxaemia",
+      "confidence": 0.095,
+      "risk": "INCONCLUSIVE",
+      "telemetryAvailable": false,
+      "top3": [
+        [
+          "Enterotoxaemia",
+          0.0955
+        ],
+        [
+          "FMD",
+          0.0897
+        ],
+        [
+          "PPR",
+          0.0836
+        ]
+      ]
+    },
+    {
+      "species": "Sheep",
+      "predictedDisease": "FMD",
+      "confidence": 0.332,
+      "risk": "INCONCLUSIVE",
+      "telemetryAvailable": false,
+      "top3": [
+        [
+          "FMD",
+          0.3317
+        ],
+        [
+          "Anthrax",
+          0.0746
+        ],
+        [
+          "Enterotoxaemia",
+          0.0551
+        ]
+      ]
+    },
+    {
+      "species": "Chicken",
+      "predictedDisease": "NewcastleDisease",
+      "confidence": 0.487,
+      "risk": "LOW",
+      "telemetryAvailable": false,
+      "top3": [
+        [
+          "NewcastleDisease",
+          0.4872
+        ],
+        [
+          "AvianInfluenza",
+          0.2687
+        ],
+        [
+          "E.coli",
+          0.2217
+        ]
+      ]
+    }
+  ],
+  "iotWithTelemetry": true,
+  "iotWithoutTelemetry": true,
+  "clinicalValidation": false,
+  "note": "Functional integration validation only; not a clinical accuracy benchmark."
+}

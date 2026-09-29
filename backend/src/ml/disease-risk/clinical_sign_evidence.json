@@ -1,0 +1,246 @@
+{
+  "version": "1.0",
+  "basis": "Source-derived clinical-sign evidence layer; not individual patient observations.",
+  "sources": [
+    {
+      "name": "WOAH disease pages and manuals",
+      "url": "https://www.woah.org/en/disease/foot-and-mouth-disease/"
+    },
+    {
+      "name": "WOAH FMD recognition guide",
+      "url": "https://www.woah.org/en/document/how-to-recognise-foot-and-mouth-disease-in-cattle-or-other-farm-animals/"
+    },
+    {
+      "name": "WOAH animal disease data collection / WAHIS",
+      "url": "https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/"
+    },
+    {
+      "name": "PLOS One PBASS animal syndrome surveillance",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120761"
+    }
+  ],
+  "diseases": {
+    "FMD": {
+      "species": [
+        "Cattle",
+        "Buffalo",
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": [
+        "fever",
+        "lesions",
+        "appetiteLoss",
+        "lameness"
+      ]
+    },
+    "HS": {
+      "species": [
+        "Cattle",
+        "Buffalo",
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": [
+        "fever",
+        "appetiteLoss",
+        "cough",
+        "nasalDischarge"
+      ]
+    },
+    "PPR": {
+      "species": [
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": [
+        "fever",
+        "nasalDischarge",
+        "cough",
+        "diarrhea",
+        "appetiteLoss",
+        "lesions"
+      ]
+    },
+    "NewcastleDisease": {
+      "species": [
+        "Chicken"
+      ],
+      "symptoms": [
+        "cough",
+        "nasalDischarge",
+        "diarrhea",
+        "appetiteLoss",
+        "lameness"
+      ]
+    },
+    "AvianInfluenza": {
+      "species": [
+        "Chicken"
+      ],
+      "symptoms": [
+        "fever",
+        "cough",
+        "nasalDischarge",
+        "diarrhea",
+        "appetiteLoss"
+      ]
+    },
+    "BlackQuarter": {
+      "species": [
+        "Cattle",
+        "Buffalo",
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": [
+        "fever",
+        "appetiteLoss",
+        "lameness"
+      ]
+    },
+    "Enterotoxaemia": {
+      "species": [
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": [
+        "diarrhea",
+        "appetiteLoss"
+      ]
+    },
+    "Bluetongue": {
+      "species": [
+        "Sheep",
+        "Goat",
+        "Cattle",
+        "Buffalo"
+      ],
+      "symptoms": [
+        "fever",
+        "lesions",
+        "nasalDischarge",
+        "lameness",
+        "diarrhea",
+        "appetiteLoss"
+      ]
+    },
+    "Anthrax": {
+      "species": [
+        "Cattle",
+        "Buffalo",
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": [
+        "fever",
+        "appetiteLoss"
+      ]
+    },
+    "SheepGoatPox": {
+      "species": [
+        "Sheep",
+        "Goat"
+      ],
+      "symptoms": [
+        "fever",
+        "lesions",
+        "appetiteLoss",
+        "nasalDischarge"
+      ]
+    },
+    "FootRot": {
+      "species": [
+        "Sheep",
+        "Goat",
+        "Cattle",
+        "Buffalo"
+      ],
+      "symptoms": [
+        "lameness",
+        "lesions"
+      ]
+    },
+    "Trypanosomiasis": {
+      "species": [
+        "Cattle",
+        "Buffalo",
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": [
+        "fever",
+        "appetiteLoss"
+      ]
+    },
+    "Theileriosis": {
+      "species": [
+        "Cattle",
+        "Buffalo",
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": [
+        "fever",
+        "appetiteLoss"
+      ]
+    },
+    "Babesiosis": {
+      "species": [
+        "Cattle",
+        "Buffalo",
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": [
+        "fever",
+        "appetiteLoss"
+      ]
+    },
+    "CCPP": {
+      "species": [
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": [
+        "fever",
+        "cough",
+        "nasalDischarge",
+        "appetiteLoss"
+      ]
+    },
+    "E.coli": {
+      "species": [
+        "Chicken",
+        "Cattle",
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": [
+        "diarrhea",
+        "appetiteLoss"
+      ]
+    },
+    "Fascioliasis": {
+      "species": [
+        "Cattle",
+        "Buffalo",
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": [
+        "diarrhea",
+        "appetiteLoss"
+      ]
+    },
+    "Rabies": {
+      "species": [
+        "Cattle",
+        "Buffalo",
+        "Goat",
+        "Sheep"
+      ],
+      "symptoms": []
+    }
+  }
+}

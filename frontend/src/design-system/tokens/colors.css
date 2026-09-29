@@ -1,0 +1,77 @@
+/**
+ * JeevRaksha color tokens
+ * Unified professional veterinary/animal-health SaaS design palette
+ */
+:root {
+  /* Primary brand greens */
+  --jr-color-primary: #00A651;
+  --jr-color-primary-hover: #008F45;
+  --jr-color-primary-light: #EAF8F0;
+  --jr-color-primary-muted: #F0FAF4;
+  --jr-color-primary-border: #CDEDD9;
+  --jr-color-primary-subtle: #F4F7F5;
+
+  /* Extended brand */
+  --jr-color-dark-green: #064E3B;
+  --jr-color-deep-green: #0F172A;
+  --jr-color-leaf: #059669;
+
+  /* Surfaces */
+  --jr-color-bg: #F4F7F5;
+  --jr-color-surface: #FFFFFF;
+  --jr-color-surface-raised: #FFFFFF;
+  --jr-color-surface-sunken: #F8FAFC;
+  --jr-color-overlay: rgba(15, 23, 42, 0.45);
+
+  /* Text - Dark Navy hierarchy */
+  --jr-color-text: #0F172A;
+  --jr-color-text-secondary: #334155;
+  --jr-color-text-muted: #64748B;
+  --jr-color-text-inverse: #FFFFFF;
+  --jr-color-text-on-primary: #FFFFFF;
+
+  /* Borders */
+  --jr-color-border: #DDE7E3;
+  --jr-color-border-strong: #CBD5E1;
+  --jr-color-border-subtle: #F1F5F9;
+
+  /* Semantic badges & states */
+  --jr-color-success: #047857;
+  --jr-color-success-bg: #ECFDF5;
+  --jr-color-success-border: #A7F3D0;
+
+  --jr-color-warning: #B45309;
+  --jr-color-warning-bg: #FFFBEB;
+  --jr-color-warning-border: #FDE68A;
+
+  --jr-color-danger: #B91C1C;
+  --jr-color-danger-bg: #FEF2F2;
+  --jr-color-danger-border: #FCA5A5;
+
+  --jr-color-info: #1D4ED8;
+  --jr-color-info-bg: #EFF6FF;
+  --jr-color-info-border: #BFDBFE;
+
+  /* Focus & selection */
+  --jr-color-focus-ring: rgba(5, 150, 105, 0.18);
+  --jr-color-selection-bg: rgba(0, 166, 81, 0.15);
+  --jr-color-selection-text: #0F172A;
+
+  /* Legacy aliases — keep existing CSS fully functional */
+  --primary-green: #00A651;
+  --primary-green-hover: #008F45;
+  --primary-green-light: #EAF8F0;
+  --primary-green-border: #CDEDD9;
+  --jr-dark-green: #064E3B;
+  --jr-deep-green: #0F172A;
+  --jr-leaf-green: #059669;
+  --jr-bg: #F4F7F5;
+  --jr-surface: #FFFFFF;
+  --jr-border: #DDE7E3;
+  --jr-text: #0F172A;
+  --jr-muted: #64748B;
+  --bg-white: #FFFFFF;
+  --text-dark: #0F172A;
+  --text-muted: #64748B;
+}
+

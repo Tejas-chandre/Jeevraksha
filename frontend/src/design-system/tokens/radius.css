@@ -1,0 +1,10 @@
+/**
+ * JeevRaksha border-radius tokens
+ */
+:root {
+  --jr-radius-sm: 8px;
+  --jr-radius-md: 12px;
+  --jr-radius-lg: 16px;
+  --jr-radius-xl: 20px;
+  --jr-radius-full: 9999px;
+}

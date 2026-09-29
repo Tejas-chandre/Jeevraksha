@@ -1,0 +1,117 @@
+{
+  "sensorClasses": {
+    "large_neck": {
+      "species": [
+        "Cattle",
+        "Buffalo"
+      ],
+      "measurements": [
+        "temperature",
+        "heartRate",
+        "movement"
+      ]
+    },
+    "small_neck": {
+      "species": [
+        "Goat",
+        "Sheep"
+      ],
+      "measurements": [
+        "temperature",
+        "heartRate",
+        "movement"
+      ]
+    },
+    "poultry_temperature": {
+      "species": [
+        "Poultry"
+      ],
+      "measurements": [
+        "temperature"
+      ]
+    }
+  },
+  "species": {
+    "Cattle": {
+      "sensorClass": "large_neck",
+      "temperature_c": {
+        "reference_min": 38.0,
+        "reference_max": 39.3,
+        "baseline": 38.65
+      },
+      "heart_rate_bpm": {
+        "reference_min": 48,
+        "reference_max": 84,
+        "baseline": 66
+      },
+      "movement_index": {
+        "min": 0,
+        "max": 100,
+        "baseline": 70
+      }
+    },
+    "Buffalo": {
+      "sensorClass": "large_neck",
+      "temperature_c": {
+        "reference_min": 37.8,
+        "reference_max": 39.0,
+        "baseline": 38.4
+      },
+      "heart_rate_bpm": {
+        "reference_min": 40,
+        "reference_max": 60,
+        "baseline": 50
+      },
+      "movement_index": {
+        "min": 0,
+        "max": 100,
+        "baseline": 70
+      }
+    },
+    "Goat": {
+      "sensorClass": "small_neck",
+      "temperature_c": {
+        "reference_min": 38.5,
+        "reference_max": 39.7,
+        "baseline": 39.1
+      },
+      "heart_rate_bpm": {
+        "reference_min": 70,
+        "reference_max": 80,
+        "baseline": 75
+      },
+      "movement_index": {
+        "min": 0,
+        "max": 100,
+        "baseline": 72
+      }
+    },
+    "Sheep": {
+      "sensorClass": "small_neck",
+      "temperature_c": {
+        "reference_min": 38.3,
+        "reference_max": 39.9,
+        "baseline": 39.1
+      },
+      "heart_rate_bpm": {
+        "reference_min": 70,
+        "reference_max": 80,
+        "baseline": 75
+      },
+      "movement_index": {
+        "min": 0,
+        "max": 100,
+        "baseline": 72
+      }
+    },
+    "Poultry": {
+      "sensorClass": "poultry_temperature",
+      "temperature_c": {
+        "reference_min": 40.6,
+        "reference_max": 43.0,
+        "baseline": 41.8
+      },
+      "notes": "Poultry IoT in this project measures temperature only. Heart rate, movement and derived deviations are intentionally absent from poultry telemetry."
+    }
+  }
+}

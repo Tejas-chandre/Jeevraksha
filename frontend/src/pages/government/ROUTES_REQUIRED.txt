@@ -1,0 +1,23 @@
+GOVERNMENT ROUTES REQUIRED IN frontend/src/routes/AppRoutes.jsx
+
+The Government sidebar links these paths:
+ /government/dashboard
+ /government/district
+ /government/surveillance
+ /government/risk-map
+ /government/vaccinations
+ /government/treatments
+ /government/laboratory
+ /government/field-operations
+ /government/mortality
+ /government/advisories
+ /government/reports
+ /government/data-quality
+ /government/profile
+
+The current project AppRoutes only registers dashboard, district, surveillance,
+vaccinations, treatments and reports. The five missing routes (risk-map,
+laboratory, field-operations, mortality, advisories, data-quality, profile)
+must be registered in AppRoutes.jsx for those pages to open. This is outside
+the government folder by React Router architecture and is intentionally not
+duplicated here.

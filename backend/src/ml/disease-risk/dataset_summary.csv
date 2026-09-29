@@ -1,0 +1,8 @@
+metric,value
+records,133
+columns,22
+species_present,"Buffalo, Cattle, Chicken, Goat, Poultry, Sheep"
+real_source_records,85
+surveillance_occurrence_records,48
+synthetic_rows_added,0
+fabricated_clinical_values_added,0

@@ -1,0 +1,62 @@
+.lab-page {
+  color: #0F172A;
+}
+.lab-kpi {
+  border: 1px solid #DDE7E3;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  border-radius: 16px;
+  background: #FFFFFF;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.lab-kpi:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+.lab-kpi .kpi-icon {
+  background: #EAF8F0;
+  color: #059669;
+}
+.lab-kpi .kpi-value {
+  color: #0F172A;
+  font-weight: 800;
+}
+.lab-panel,
+.lab-profile-card {
+  border: 1px solid #DDE7E3;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  border-radius: 16px;
+  background: #FFFFFF;
+}
+.lab-panel-header h3 {
+  color: #0F172A;
+  font-weight: 700;
+}
+.lab-btn.primary {
+  background: #00A651;
+  border-color: #00A651;
+  color: #FFFFFF;
+  border-radius: 10px;
+  font-weight: 700;
+}
+.lab-table th {
+  background: #F8FAFC;
+  color: #0F172A;
+  font-weight: 700;
+}
+.lab-table td {
+  font-size: 14px;
+  color: #334155;
+}
+.lab-tabs {
+  background: #FFFFFF;
+  border-bottom: 1px solid #E2E8F0;
+}
+.lab-tab.active {
+  color: #00A651;
+  border-bottom-color: #00A651;
+  font-weight: 700;
+}
+.lab-avatar-lg {
+  background: #EAF8F0;
+  color: #059669;
+}

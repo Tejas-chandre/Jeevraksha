@@ -1,0 +1,752 @@
+/* JeevRaksha - Vaccination Management Styles */
+
+.vaccination-page-layout {
+  background: #F4F7F5;
+  min-height: 100vh;
+}
+
+.vaccination-content-area {
+  padding: 24px 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ========================================================
+   1. PAGE HEADER CARD
+   ======================================================== */
+.vaccination-header-card {
+  background: #FFFFFF;
+  border: 1px solid #DDE7E3;
+  border-radius: 20px;
+  padding: 24px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.03);
+}
+
+.vaccination-header-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.vaccination-header-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 6px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vaccination-header-sub {
+  font-size: 0.95rem;
+  color: #047857;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+}
+
+.vaccination-header-desc {
+  font-size: 0.86rem;
+  color: #64748B;
+  margin: 0;
+  line-height: 1.45;
+}
+
+.vaccination-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-primary-record-vax {
+  background: #059669;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 10px;
+  padding: 11px 20px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary-record-vax:hover {
+  background: #047857;
+  transform: translateY(-1px);
+}
+
+.vaccination-coverage-badge {
+  background: #FFFFFF;
+  border: 1px solid #DDE7E3;
+  border-radius: 14px;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.02);
+}
+
+.vaccination-coverage-badge .badge-icon {
+  font-size: 1.75rem;
+}
+
+.vaccination-coverage-badge .badge-text-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.vaccination-coverage-badge .badge-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #64748B;
+  letter-spacing: 0.04em;
+}
+
+.vaccination-coverage-badge .badge-percent {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #059669;
+  line-height: 1.1;
+}
+
+.vaccination-coverage-badge .badge-sub {
+  font-size: 0.74rem;
+  color: #64748B;
+  font-weight: 600;
+}
+
+/* ========================================================
+   2. 4-CARD SUMMARY ROW
+   ======================================================== */
+.vax-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.vax-summary-card {
+  background: #FFFFFF;
+  border: 1px solid #DDE7E3;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+  transition: all 0.2s ease;
+}
+
+.vax-summary-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+}
+
+.vax-summary-card .icon-box {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.vax-summary-card.protected .icon-box {
+  background: #ECFDF5;
+  border: 1px solid #A7F3D0;
+  color: #059669;
+}
+
+.vax-summary-card.upcoming .icon-box {
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  color: #2563EB;
+}
+
+.vax-summary-card.overdue .icon-box {
+  background: #FEF2F2;
+  border: 1px solid #FECDD3;
+  color: #DC2626;
+}
+
+.vax-summary-card.coverage .icon-box {
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  color: #16A34A;
+}
+
+.vax-summary-card .meta-col {
+  min-width: 0;
+  flex: 1;
+}
+
+.vax-summary-card .card-lbl {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: #64748B;
+  letter-spacing: 0.05em;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.vax-summary-card .card-num {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0F172A;
+  line-height: 1.1;
+  margin-bottom: 2px;
+}
+
+.vax-summary-card .card-desc {
+  font-size: 0.78rem;
+  color: #64748B;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ========================================================
+   3. VACCINATION COVERAGE PANEL
+   ======================================================== */
+.vax-coverage-panel {
+  background: #FFFFFF;
+  border: 1px solid #DDE7E3;
+  border-radius: 18px;
+  padding: 22px 26px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+}
+
+.vax-coverage-panel .panel-head {
+  margin-bottom: 16px;
+}
+
+.vax-coverage-panel .panel-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 3px 0;
+}
+
+.vax-coverage-panel .panel-sub {
+  font-size: 0.86rem;
+  color: #64748B;
+  margin: 0;
+}
+
+.vax-progress-bar-container {
+  background: #F1F5F9;
+  border-radius: 999px;
+  height: 14px;
+  width: 100%;
+  overflow: hidden;
+  margin: 14px 0;
+  display: flex;
+}
+
+.vax-progress-fill {
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+.vax-progress-fill.vaccinated {
+  background: #059669;
+}
+
+.vax-progress-fill.due-soon {
+  background: #EAB308;
+}
+
+.vax-progress-fill.overdue {
+  background: #EF4444;
+}
+
+.vax-coverage-stats-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #F1F7F4;
+}
+
+.stat-pill-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+}
+
+.stat-pill-item .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.stat-pill-item .dot.vaccinated { background: #059669; }
+.stat-pill-item .dot.due-soon { background: #EAB308; }
+.stat-pill-item .dot.overdue { background: #EF4444; }
+.stat-pill-item .dot.not-vax { background: #CBD5E1; }
+
+.stat-pill-item label { color: #64748B; font-weight: 600; }
+.stat-pill-item strong { color: #0F172A; font-weight: 800; }
+
+.coverage-activity-note {
+  font-size: 0.78rem;
+  color: #64748B;
+  font-weight: 600;
+}
+
+/* ========================================================
+   4. LIVESTOCK CATEGORY SELECTOR CARDS
+   ======================================================== */
+.vax-categories-section {
+  background: #FFFFFF;
+  border: 1px solid #DDE7E3;
+  border-radius: 18px;
+  padding: 22px 26px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+}
+
+.vax-categories-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  margin-top: 16px;
+}
+
+@media (max-width: 1024px) {
+  .vax-categories-grid {
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  }
+}
+
+.category-vax-card {
+  background: #FFFFFF;
+  border: 2px solid #DDE7E3;
+  border-radius: 16px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 135px;
+}
+
+.category-vax-card:hover {
+  border-color: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(5, 150, 105, 0.08);
+}
+
+.category-vax-card.selected {
+  border-color: #059669;
+  background: #EFFBF5;
+  box-shadow: 0 6px 18px rgba(5, 150, 105, 0.14);
+}
+
+.category-vax-card .card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.category-vax-card .animal-emoji {
+  font-size: 1.8rem;
+}
+
+.category-vax-card .reg-count-badge {
+  background: #F1F5F9;
+  color: #475569;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+.category-vax-card.selected .reg-count-badge {
+  background: #ECFDF5;
+  color: #047857;
+  border: 1px solid #A7F3D0;
+}
+
+.category-vax-card .species-name {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 2px 0;
+}
+
+.category-vax-card .vax-stat-sub {
+  font-size: 0.76rem;
+  color: #64748B;
+  margin: 0 0 8px 0;
+}
+
+.mini-progress-track {
+  background: #E2E8F0;
+  border-radius: 999px;
+  height: 5px;
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.mini-progress-fill {
+  background: #059669;
+  height: 100%;
+  border-radius: 999px;
+}
+
+.category-vax-card .view-link {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #059669;
+  display: block;
+}
+
+/* ========================================================
+   5. SEARCH & FILTERS TOOLBAR
+   ======================================================== */
+.vax-toolbar-card {
+  background: #FFFFFF;
+  border: 1px solid #DDE7E3;
+  border-radius: 18px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+}
+
+.vax-toolbar-grid {
+  display: grid;
+  grid-template-columns: 2fr repeat(4, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+}
+
+.vax-search-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.vax-search-input-wrap input {
+  width: 100%;
+  padding: 10px 14px 10px 38px;
+  border-radius: 10px;
+  border: 1px solid #CBD5E1;
+  font-size: 0.88rem;
+  color: #0F172A;
+  outline: none;
+  transition: all 0.15s ease;
+}
+
+.vax-search-input-wrap input:focus {
+  border-color: #059669;
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.15);
+}
+
+.vax-search-input-wrap .search-icon {
+  position: absolute;
+  left: 12px;
+  font-size: 0.95rem;
+  color: #94A3B8;
+  pointer-events: none;
+}
+
+.vax-filter-select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #CBD5E1;
+  font-size: 0.84rem;
+  color: #0F172A;
+  background: #FFFFFF;
+  outline: none;
+  font-weight: 600;
+}
+
+.vax-filter-select:focus {
+  border-color: #059669;
+}
+
+.btn-clear-vax-filters {
+  background: #F1F5F9;
+  color: #475569;
+  border: 1px solid #CBD5E1;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-clear-vax-filters:hover {
+  background: #E2E8F0;
+}
+
+/* ========================================================
+   6. ANIMAL VACCINATION RECORDS TABLE & CARDS
+   ======================================================== */
+.vax-records-container {
+  background: #FFFFFF;
+  border: 1px solid #DDE7E3;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+}
+
+.vax-records-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #F1F7F4;
+}
+
+.vax-records-header h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0;
+}
+
+.vax-table-wrapper {
+  overflow-x: auto;
+}
+
+.vax-custom-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+}
+
+.vax-custom-table th {
+  background: #F8FAFC;
+  color: #64748B;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 12px 14px;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.vax-custom-table td {
+  padding: 14px;
+  border-bottom: 1px solid #F1F5F9;
+  font-size: 0.88rem;
+  color: #0F172A;
+  vertical-align: middle;
+}
+
+.vax-custom-table tr:hover td {
+  background: #F8FAFC;
+}
+
+.vax-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.vax-status-badge.up-to-date {
+  background: #ECFDF5;
+  color: #047857;
+  border: 1px solid #A7F3D0;
+}
+
+.vax-status-badge.due-soon {
+  background: #FEF9C3;
+  color: #854D0E;
+  border: 1px solid #FDE047;
+}
+
+.vax-status-badge.overdue {
+  background: #FEF2F2;
+  color: #991B1B;
+  border: 1px solid #FECDD3;
+}
+
+.vax-status-badge.not-vaccinated {
+  background: #F1F5F9;
+  color: #475569;
+  border: 1px solid #CBD5E1;
+}
+
+.btn-view-vax-record {
+  background: #FFFFFF;
+  color: #059669;
+  border: 1px solid #A7F3D0;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-view-vax-record:hover {
+  background: #ECFDF5;
+}
+
+/* ========================================================
+   7. UPCOMING & OVERDUE ATTENTION SECTIONS
+   ======================================================== */
+.vax-attention-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.vax-attention-card {
+  background: #FFFFFF;
+  border: 1px solid #DDE7E3;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+}
+
+.vax-attention-card.overdue-border {
+  border-color: #FECDD3;
+  background: #FFFDFD;
+}
+
+.vax-attention-card .card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #F1F7F4;
+}
+
+.vax-attention-card .card-head h4 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vax-attention-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vax-attention-item {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.vax-attention-item.overdue-item {
+  background: #FEF2F2;
+  border-color: #FECDD3;
+}
+
+/* ========================================================
+   8. MODALS & TIMELINE
+   ======================================================== */
+.vax-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(15, 23, 42, 0.5);
+  backdrop-filter: blur(4px);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.vax-modal-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  padding: 28px;
+  box-sizing: border-box;
+}
+
+.vax-timeline-list {
+  position: relative;
+  padding-left: 20px;
+  border-left: 2px solid #A7F3D0;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vax-timeline-item {
+  position: relative;
+}
+
+.vax-timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -26px;
+  top: 4px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #059669;
+  border: 2px solid #FFFFFF;
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 1024px) {
+  .vax-toolbar-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .vaccination-content-area {
+    padding: 16px;
+  }
+  .vax-toolbar-grid {
+    grid-template-columns: 1fr;
+  }
+  .vax-categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,22 @@
+/**
+ * JeevRaksha spacing tokens — 4px base grid
+ */
+:root {
+  --jr-space-1: 4px;
+  --jr-space-2: 8px;
+  --jr-space-3: 12px;
+  --jr-space-4: 16px;
+  --jr-space-5: 20px;
+  --jr-space-6: 24px;
+  --jr-space-8: 32px;
+  --jr-space-10: 40px;
+  --jr-space-12: 48px;
+
+  /* Layout */
+  --jr-sidebar-width: 260px;
+  --jr-sidebar-width-collapsed: 72px;
+  --jr-header-height: 72px;
+  --jr-content-max-width: 1280px;
+  --jr-page-padding-x: var(--jr-space-8);
+  --jr-page-padding-y: var(--jr-space-6);
+}

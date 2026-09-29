@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "JeevRaksha",
+    "slug": "jeevraksha-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo-mark.png",
+    "userInterfaceStyle": "light",
+
+    "android": {
+      "package": "in.jeevraksha.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo-mark.png",
+        "backgroundColor": "#EAF7EF"
+      }
+    },
+
+    "ios": {
+      "bundleIdentifier": "in.jeevraksha.mobile",
+      "supportsTablet": true
+    },
+
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/jeevraksha-logo-full.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#F4FBF7",
+          "imageWidth": 220
+        }
+      ],
+
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow JeevRaksha to attach livestock health evidence from your photo library.",
+          "cameraPermission": "Allow JeevRaksha to take livestock health evidence photos.",
+          "microphonePermission": false
+        }
+      ],
+
+      [
+        "expo-secure-store",
+        {
+          "configureAndroidBackup": true
+        }
+      ]
+    ]
+  }
+}

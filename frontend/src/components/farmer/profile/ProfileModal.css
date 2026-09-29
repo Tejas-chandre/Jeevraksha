@@ -1,0 +1,315 @@
+/* ============================================================
+   JEEVRAKSHA - FARMER PROFILE MODAL STYLES
+   ============================================================ */
+
+.modal-backdrop-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background: rgba(15, 23, 42, 0.48);
+
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.modal-content-card {
+  width: 100%;
+  max-width: 520px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+
+  box-shadow:
+    0 24px 60px rgba(15, 23, 42, 0.18),
+    0 8px 24px rgba(15, 23, 42, 0.08);
+
+  padding: 24px;
+
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+
+  animation: profileModalEnter 0.18s ease-out;
+}
+
+@keyframes profileModalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ============================================================
+   MODAL HEADER
+   ============================================================ */
+
+.modal-header-block {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.modal-title {
+  margin: 0;
+
+  color: #102a43;
+
+  font-size: 20px;
+  font-weight: 800;
+
+  line-height: 1.25;
+}
+
+.modal-sub {
+  margin: 5px 0 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  line-height: 1.5;
+}
+
+.btn-close-modal {
+  width: 34px;
+  height: 34px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+
+  background: #f8fafc;
+
+  color: #64748b;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.btn-close-modal:hover {
+  background: #fef2f2;
+  border-color: #fecaca;
+  color: #dc2626;
+}
+
+/* ============================================================
+   FORM
+   ============================================================ */
+
+.modal-form-body {
+  width: 100%;
+}
+
+.hfilter-item-group {
+  width: 100%;
+}
+
+.hfilter-label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #334155;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.hsearch-field-input {
+  width: 100%;
+  height: 44px;
+
+  box-sizing: border-box;
+
+  padding: 0 13px;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #102a43;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.hsearch-field-input:hover {
+  border-color: #94a3b8;
+}
+
+.hsearch-field-input:focus {
+  border-color: #00a83b;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 3px rgba(0, 168, 59, 0.1);
+}
+
+.hsearch-field-input::placeholder {
+  color: #94a3b8;
+}
+
+.hsearch-field-input:disabled {
+  background: #f8fafc;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* ============================================================
+   MODAL FOOTER
+   ============================================================ */
+
+.modal-footer-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+
+  padding-top: 4px;
+}
+
+.btn-modal-cancel {
+  min-height: 40px;
+
+  padding: 9px 17px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 9px;
+
+  background: #ffffff;
+
+  color: #475569;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.btn-modal-cancel:hover {
+  border-color: #94a3b8;
+  background: #f8fafc;
+  color: #334155;
+}
+
+/* ============================================================
+   GREEN PRIMARY BUTTON
+   ============================================================ */
+
+.modal-content-card .btn-primary-green-auto {
+  min-height: 40px;
+
+  padding: 9px 17px;
+
+  background: #00a83b;
+
+  color: #ffffff;
+
+  border: none;
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.modal-content-card .btn-primary-green-auto:hover {
+  background: #008f32;
+
+  box-shadow:
+    0 5px 14px rgba(0, 168, 59, 0.22);
+
+  transform: translateY(-1px);
+}
+
+/* ============================================================
+   ERROR MESSAGE
+   ============================================================ */
+
+.modal-content-card .modal-error-message {
+  margin-bottom: 16px;
+
+  padding: 10px 12px;
+
+  border: 1px solid #fecaca;
+  border-radius: 9px;
+
+  background: #fef2f2;
+
+  color: #dc2626;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+
+@media (max-width: 600px) {
+  .modal-backdrop-overlay {
+    padding: 14px;
+  }
+
+  .modal-content-card {
+    padding: 19px;
+
+    max-height: calc(100vh - 28px);
+
+    border-radius: 15px;
+  }
+
+  .modal-title {
+    font-size: 18px;
+  }
+
+  .modal-footer-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .modal-footer-actions button {
+    width: 100%;
+  }
+}

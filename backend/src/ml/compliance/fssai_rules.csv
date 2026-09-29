@@ -1,0 +1,6 @@
+Rule_ID,Rule_Name,Applies_To,Compliance_Result,Source
+FSSAI-001,Withdrawal period must be completed before food enters supply chain,Milk|Meat|Eggs|Fish,Pass,FSSAI CTR Regulations
+FSSAI-002,Estimated residue must not exceed permitted MRL,Milk|Meat|Eggs|Fish,Pass,FSSAI CTR Regulations
+FSSAI-003,Antibiotic misuse is not permitted in food animal production,Milk|Meat|Eggs|Fish,Pass,FSSAI CTR Amendment 2024
+FSSAI-004,Unsafe prediction requires compliance failure,Milk|Meat|Eggs|Fish,Fail,FSSAI CTR Regulations
+FSSAI-005,Overdose or Overuse requires compliance review,Milk|Meat|Eggs|Fish,Review,FSSAI CTR Regulations

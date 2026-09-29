@@ -1,0 +1,213 @@
+.farmer-main-content {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  min-width: 0;
+  padding: 24px 32px 40px;
+  background: #F4F7F5;
+}
+.farmer-top-header {
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.farmer-header-title {
+  color: #0F172A;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.farmer-header-sub,
+.farmer-header-desc {
+  color: #64748B;
+  font-size: 13px;
+}
+.farmer-summary-cards-grid,
+.profile-top-3grid,
+.profile-mid-4grid,
+.profile-bottom-4grid {
+  gap: 18px;
+}
+.summary-card-item {
+  border: 1px solid #DDE7E3;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 20px;
+}
+.card-title,
+.dash-section-title {
+  color: #0F172A;
+  font-weight: 700;
+}
+.card-value {
+  color: #0F172A;
+  font-weight: 800;
+}
+.desktop-table-container {
+  overflow-x: auto;
+  border-radius: 16px;
+  border: 1px solid #DDE7E3;
+  background: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+.farmer-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #FFFFFF;
+  overflow: hidden;
+}
+.farmer-data-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  color: #0F172A;
+  background: #F8FAFC;
+  border-bottom: 1px solid #E2E8F0;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+.farmer-data-table td {
+  padding: 14px 16px;
+  font-size: 14px;
+  color: #334155;
+  border-bottom: 1px solid #F1F5F9;
+  vertical-align: middle;
+}
+.farmer-data-table tr:hover td {
+  background: #F8FAFC;
+}
+.farmer-data-table tr:last-child td {
+  border-bottom: 0;
+}
+.form-grid-2,
+.form-grid-3 {
+  align-items: start;
+  gap: 16px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.form-label {
+  color: #1E293B;
+  font-weight: 600;
+  font-size: 13px;
+}
+.form-input {
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: #0F172A;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  outline: none;
+}
+.form-input:focus {
+  border-color: #059669;
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.15);
+}
+textarea.form-input {
+  min-height: 100px;
+  resize: vertical;
+}
+.btn-primary-green-auto,
+.btn-secondary-white-auto,
+.btn-view-record-primary,
+.btn-add-livestock-primary,
+.btn-save-draft,
+.btn-cancel {
+  min-height: 42px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+.btn-primary-green-auto,
+.btn-view-record-primary,
+.btn-add-livestock-primary,
+.btn-save-draft {
+  background: #00A651;
+  color: #FFFFFF;
+  border: none;
+  box-shadow: 0 2px 6px rgba(0, 166, 81, 0.2);
+}
+.btn-primary-green-auto:hover,
+.btn-view-record-primary:hover,
+.btn-add-livestock-primary:hover,
+.btn-save-draft:hover {
+  background: #008F45;
+}
+.btn-secondary-white-auto,
+.btn-cancel {
+  background: #FFFFFF;
+  color: #0F172A;
+  border: 1px solid #DDE7E3;
+}
+.btn-secondary-white-auto:hover,
+.btn-cancel:hover {
+  border-color: #00A651;
+  color: #00A651;
+  background: #F8FAFC;
+}
+.results-count-pill,
+.hrec-by-pill,
+.rtype-badge,
+.status-pill-badge {
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 4px 10px;
+}
+.search-filters-combined-grid {
+  background: #FFFFFF;
+  border: 1px solid #DDE7E3;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  padding: 20px;
+}
+.empty-dash-icon,
+.empty-icon-circle,
+.hero-icon-circle-green {
+  background: #EAF8F0;
+  color: #059669;
+}
+.vet-hero-header-card {
+  background: #FFFFFF;
+  border: 1px solid #DDE7E3;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  padding: 24px;
+}
+.vet-hero-title {
+  color: #0F172A;
+  font-size: 22px;
+  font-weight: 800;
+}
+.vet-hero-subtitle {
+  color: #64748B;
+  font-size: 14px;
+}
+@media (max-width: 768px) {
+  .farmer-main-content {
+    padding: 16px;
+  }
+  .farmer-top-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .profile-top-3grid,
+  .profile-mid-4grid,
+  .profile-bottom-4grid {
+    grid-template-columns: 1fr !important;
+  }
+  .form-grid-2,
+  .form-grid-3 {
+    grid-template-columns: 1fr !important;
+  }
+}

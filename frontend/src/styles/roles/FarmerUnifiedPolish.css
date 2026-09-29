@@ -1,0 +1,652 @@
+/* ============================================================
+   JEEVRAKSHA FARMER — FINAL UI CONSISTENCY / CARD POLISH
+   Visual-only layer. Keeps page behaviour, data and APIs intact.
+   Report Health Issue is the visual reference page.
+   ============================================================ */
+
+:root {
+  --jr-fp-green: #00a651;
+  --jr-fp-green-dark: #008f46;
+  --jr-fp-bg: #f4f8f6;
+  --jr-fp-card: #ffffff;
+  --jr-fp-border: #dce7e2;
+  --jr-fp-muted: #64748b;
+  --jr-fp-ink: #102a43;
+  --jr-fp-radius: 18px;
+  --jr-fp-shadow: 0 5px 18px rgba(15, 23, 42, 0.055);
+  --jr-fp-shadow-hover: 0 10px 26px rgba(15, 23, 42, 0.075);
+}
+
+/* ---------- Stable application shell ---------- */
+.farmer-dashboard-layout {
+  background: var(--jr-fp-bg) !important;
+}
+
+.farmer-main-content {
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+  background: var(--jr-fp-bg) !important;
+  padding: 28px 30px 44px !important;
+}
+
+.farmer-main-content>* {
+  width: min(100%, 1500px) !important;
+  max-width: 1500px !important;
+  box-sizing: border-box !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* ---------- Shared page-header card: Report Issue reference ---------- */
+.farmer-top-header,
+.my-livestock-page-header,
+.mortality-header-card,
+.vaccination-header-card,
+.vet-hero-header-card {
+  width: 100% !important;
+  min-height: 100px !important;
+  box-sizing: border-box !important;
+  background: var(--jr-fp-card) !important;
+  border: 1px solid var(--jr-fp-border) !important;
+  border-radius: 18px !important;
+  box-shadow: var(--jr-fp-shadow) !important;
+}
+
+.farmer-top-header,
+.my-livestock-page-header {
+  padding: 22px 24px !important;
+  margin-bottom: 20px !important;
+}
+
+.farmer-header-title,
+.my-livestock-page-header h1,
+.mortality-header-title,
+.vaccination-header-title,
+.vet-hero-title {
+  color: var(--jr-fp-ink) !important;
+  line-height: 1.18 !important;
+  letter-spacing: -0.025em !important;
+  margin: 0 !important;
+}
+
+.farmer-header-desc,
+.my-livestock-page-header p,
+.mortality-header-sub,
+.mortality-header-desc,
+.vaccination-header-sub,
+.vaccination-header-desc,
+.vet-hero-subtitle {
+  color: var(--jr-fp-muted) !important;
+  line-height: 1.55 !important;
+}
+
+/* ---------- Common card geometry ---------- */
+.health-card-container,
+.dash-section-wrapper,
+.report-progress-container,
+.report-step-card,
+.review-section-card,
+.review-case-hero-card,
+.mortality-form-card,
+.mortality-step-card,
+.mortality-stepper-card,
+.vax-summary-card,
+.vax-categories-section,
+.vax-toolbar-card,
+.vax-records-container,
+.vax-attention-card,
+.vet-action-card,
+.professional-profile-card,
+.emergency-banner-container,
+.my-livestock-category-card,
+.my-livestock-summary-card,
+.my-livestock-toolbar-card,
+.my-livestock-animal-card,
+.my-livestock-empty-card {
+  box-sizing: border-box !important;
+  background: var(--jr-fp-card) !important;
+  border: 1px solid var(--jr-fp-border) !important;
+  border-radius: var(--jr-fp-radius) !important;
+  box-shadow: var(--jr-fp-shadow) !important;
+}
+
+.health-card-container,
+.dash-section-wrapper,
+.report-step-card,
+.mortality-form-card,
+.mortality-step-card,
+.review-section-card {
+  padding: 20px !important;
+}
+
+.report-progress-container,
+.mortality-stepper-card {
+  padding: 14px 18px !important;
+}
+
+/* Cards do not resize/jump because of content changes. */
+.my-livestock-category-card,
+.my-livestock-summary-card,
+.my-livestock-animal-card,
+.vax-summary-card,
+.category-vax-card,
+.vet-action-card,
+.professional-profile-card {
+  min-width: 0 !important;
+  overflow: hidden !important;
+}
+
+.my-livestock-category-card,
+.my-livestock-summary-card,
+.vax-summary-card {
+  min-height: 150px !important;
+}
+
+.my-livestock-animal-card {
+  min-height: 172px !important;
+}
+
+/* ---------- My Livestock: stable five-card and four-card grids ---------- */
+.my-livestock-category-grid {
+  display: grid !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+  width: 100% !important;
+  margin-bottom: 28px !important;
+}
+
+.my-livestock-summary-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  width: 100% !important;
+  margin-bottom: 28px !important;
+}
+
+.my-livestock-toolbar-card {
+  width: 100% !important;
+  padding: 16px 20px !important;
+  margin-bottom: 20px !important;
+}
+
+.my-livestock-animal-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 14px !important;
+  width: 100% !important;
+}
+
+.my-livestock-animal-card {
+  width: 100% !important;
+  padding: 18px 20px !important;
+  transition: box-shadow .18s ease, border-color .18s ease !important;
+}
+
+.my-livestock-animal-card:hover,
+.my-livestock-category-card:hover,
+.my-livestock-summary-card:hover,
+.vax-summary-card:hover,
+.vet-action-card:hover,
+.professional-profile-card:hover {
+  border-color: #b9daca !important;
+  box-shadow: var(--jr-fp-shadow-hover) !important;
+}
+
+/* Keep the detail grid stable regardless of long IDs / names. */
+.my-livestock-animal-card .farmer-animal-card-grid {
+  display: grid !important;
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  gap: 12px 14px !important;
+  align-items: stretch !important;
+  width: 100% !important;
+}
+
+.my-livestock-animal-card .farmer-animal-card-col {
+  min-width: 0 !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+  padding: 10px 12px !important;
+  background: #F8FAFC !important;
+  border: 1px solid #E2E8F0 !important;
+  border-radius: 10px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+}
+
+.my-livestock-animal-card .card-field-label {
+  font-size: 0.74rem !important;
+  color: #64748B !important;
+  display: block !important;
+  font-weight: 600 !important;
+  margin-bottom: 4px !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+.my-livestock-animal-card .card-field-id-val,
+.my-livestock-animal-card .card-field-tag-val,
+.my-livestock-animal-card .card-field-val {
+  display: block !important;
+  min-width: 0 !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+  white-space: normal !important;
+  line-height: 1.35 !important;
+}
+
+/* ---------- Report Issue workflow ---------- */
+.farmer-main-content:has(.report-progress-container) {
+  gap: 0 !important;
+}
+
+.farmer-main-content:has(.report-progress-container)>.report-progress-container,
+.farmer-main-content:has(.report-progress-container)>.alert-card,
+.farmer-main-content:has(.report-progress-container)>.report-step-card {
+  width: 100% !important;
+}
+
+.report-progress-container {
+  margin-bottom: 20px !important;
+}
+
+.progress-steps-row {
+  min-height: 38px !important;
+}
+
+.report-step-card {
+  width: 100% !important;
+  min-height: 220px !important;
+}
+
+/* ---------- Submit confirmation modal — was missing the actual CSS ---------- */
+.modal-backdrop-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 100000 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 24px !important;
+  background: rgba(15, 23, 42, 0.54) !important;
+  backdrop-filter: blur(5px) !important;
+  -webkit-backdrop-filter: blur(5px) !important;
+  animation: jrModalFadeIn .16s ease-out !important;
+}
+
+.modal-content-card {
+  width: min(100%, 650px) !important;
+  max-height: calc(100vh - 48px) !important;
+  overflow: auto !important;
+  box-sizing: border-box !important;
+  background: #fff !important;
+  border: 1px solid #dbe7e2 !important;
+  border-radius: 20px !important;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, .20) !important;
+  animation: jrModalScaleIn .18s ease-out !important;
+}
+
+.modal-header-bar {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 18px !important;
+  padding: 24px 28px 16px !important;
+  border-bottom: 1px solid #edf2ef !important;
+}
+
+.modal-title {
+  margin: 0 !important;
+  color: var(--jr-fp-ink) !important;
+  font-size: 1.35rem !important;
+  line-height: 1.25 !important;
+  font-weight: 850 !important;
+}
+
+.modal-sub {
+  margin: 5px 0 0 !important;
+  color: var(--jr-fp-muted) !important;
+  font-size: .88rem !important;
+  line-height: 1.45 !important;
+}
+
+.modal-close-btn {
+  flex: 0 0 36px !important;
+  width: 36px !important;
+  height: 36px !important;
+  padding: 0 !important;
+  border: 1px solid #dce7e2 !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  color: #334155 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 20px !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+}
+
+.modal-close-btn:hover {
+  background: #f4f8f6 !important;
+  border-color: #b9daca !important;
+}
+
+.modal-form-body {
+  padding: 22px 28px 26px !important;
+}
+
+.modal-form-body>p {
+  margin: 0 0 16px !important;
+  color: #334155 !important;
+  font-size: .96rem !important;
+  line-height: 1.65 !important;
+}
+
+.modal-actions-footer {
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding-top: 20px !important;
+  margin-top: 20px !important;
+  border-top: 1px solid #edf2ef !important;
+}
+
+.modal-actions-footer .btn-cancel,
+.modal-actions-footer .auth-submit-btn {
+  width: auto !important;
+  min-height: 44px !important;
+  padding: 10px 18px !important;
+  border-radius: 11px !important;
+  font-size: .88rem !important;
+  font-weight: 800 !important;
+}
+
+.modal-actions-footer .btn-cancel {
+  background: #fff !important;
+  color: #334155 !important;
+  border: 1px solid #cbd9d3 !important;
+}
+
+.modal-actions-footer .auth-submit-btn {
+  background: var(--jr-fp-green) !important;
+  color: #fff !important;
+  border: 1px solid var(--jr-fp-green) !important;
+  box-shadow: 0 5px 14px rgba(0, 166, 81, .18) !important;
+}
+
+/* ---------- Alert cards inside workflows ---------- */
+.alert-card {
+  box-sizing: border-box !important;
+  border-radius: 14px !important;
+  border: 1px solid var(--jr-fp-border) !important;
+  box-shadow: none !important;
+}
+
+.alert-card.alert-info {
+  background: #f4f9ff !important;
+  border-color: #cfe1f5 !important;
+}
+
+.alert-card.alert-danger {
+  background: #fff7f7 !important;
+  border-color: #fecaca !important;
+}
+
+/* ---------- Mortality: one stable content width and step card ---------- */
+.mortality-content-area,
+.vaccination-content-area,
+.vet-page-wrapper {
+  width: 100% !important;
+  max-width: 1500px !important;
+  margin: 0 auto !important;
+  box-sizing: border-box !important;
+}
+
+.mortality-header-card,
+.vaccination-header-card,
+.vet-hero-header-card {
+  padding: 22px 26px !important;
+  margin-bottom: 20px !important;
+}
+
+.mortality-form-card,
+.mortality-step-card,
+.review-section-card {
+  width: 100% !important;
+  min-height: 180px !important;
+}
+
+.mortality-card-action-bar {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-height: 70px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  border: 1px solid var(--jr-fp-border) !important;
+  border-radius: 16px !important;
+  box-shadow: var(--jr-fp-shadow) !important;
+}
+
+/* ---------- Vaccination: fixed equal-width cards ---------- */
+.vax-summary-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  width: 100% !important;
+}
+
+.vax-summary-card {
+  min-height: 148px !important;
+  padding: 18px !important;
+}
+
+.vax-categories-section {
+  width: 100% !important;
+  padding: 20px !important;
+}
+
+.vax-categories-grid {
+  display: grid !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+  width: 100% !important;
+}
+
+.category-vax-card {
+  min-height: 150px !important;
+  padding: 16px !important;
+  box-sizing: border-box !important;
+}
+
+.category-vax-card:hover,
+.category-vax-card.selected {
+  transform: none !important;
+  border-color: #70c99b !important;
+  box-shadow: var(--jr-fp-shadow-hover) !important;
+}
+
+.vax-toolbar-card,
+.vax-records-container {
+  width: 100% !important;
+}
+
+.vax-table-wrapper {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  border-radius: 14px !important;
+  overflow: auto !important;
+}
+
+/* ---------- Veterinary: stable form/card widths ---------- */
+.quick-vet-actions-4grid,
+.professionals-2grid,
+.assistance-type-selector-3grid {
+  width: 100% !important;
+  gap: 16px !important;
+}
+
+.vet-action-card,
+.professional-profile-card {
+  min-height: 150px !important;
+}
+
+/* ---------- Transitions: don't animate layout position ---------- */
+.my-livestock-category-card,
+.my-livestock-summary-card,
+.my-livestock-animal-card,
+.vax-summary-card,
+.category-vax-card,
+.vet-action-card,
+.professional-profile-card {
+  transition: box-shadow .18s ease, border-color .18s ease !important;
+}
+
+@keyframes jrModalFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes jrModalScaleIn {
+  from {
+    opacity: .96;
+    transform: translateY(6px) scale(.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1250px) {
+
+  .my-livestock-category-grid,
+  .vax-categories-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .my-livestock-summary-grid,
+  .vax-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .my-livestock-animal-card .farmer-animal-card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .farmer-main-content {
+    padding: 20px 16px 34px !important;
+  }
+
+  .my-livestock-category-grid,
+  .vax-categories-grid,
+  .my-livestock-summary-grid,
+  .vax-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .my-livestock-animal-card .farmer-animal-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .modal-content-card {
+    width: min(100%, 620px) !important;
+  }
+}
+
+@media (max-width: 620px) {
+  .farmer-main-content {
+    padding: 14px 10px 26px !important;
+  }
+
+  .farmer-top-header,
+  .my-livestock-page-header,
+  .mortality-header-card,
+  .vaccination-header-card,
+  .vet-hero-header-card,
+  .report-step-card,
+  .health-card-container,
+  .dash-section-wrapper,
+  .vax-categories-section,
+  .mortality-form-card,
+  .mortality-step-card,
+  .review-section-card {
+    border-radius: 14px !important;
+  }
+
+  .my-livestock-category-grid,
+  .vax-categories-grid,
+  .my-livestock-summary-grid,
+  .vax-summary-grid,
+  .my-livestock-animal-card .farmer-animal-card-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .modal-backdrop-overlay {
+    padding: 10px !important;
+  }
+
+  .modal-content-card {
+    max-height: calc(100vh - 20px) !important;
+    border-radius: 16px !important;
+  }
+
+  .modal-header-bar {
+    padding: 18px 18px 14px !important;
+  }
+
+  .modal-form-body {
+    padding: 18px !important;
+  }
+
+  .modal-actions-footer {
+    flex-direction: column-reverse !important;
+    align-items: stretch !important;
+  }
+
+  .modal-actions-footer .btn-cancel,
+  .modal-actions-footer .auth-submit-btn {
+    width: 100% !important;
+  }
+}
+
+/* My Livestock inline-rendered cards: normalize without changing JSX data. */
+.my-livestock-category-grid>button {
+  min-width: 0 !important;
+  min-height: 74px !important;
+  box-sizing: border-box !important;
+  border-radius: 14px !important;
+  border-color: var(--jr-fp-border) !important;
+  box-shadow: var(--jr-fp-shadow) !important;
+}
+
+.my-livestock-category-grid>button[aria-current="true"],
+.my-livestock-category-grid>button:hover {
+  border-color: #70c99b !important;
+  box-shadow: var(--jr-fp-shadow-hover) !important;
+}
+
+.my-livestock-summary-grid>div {
+  min-width: 0 !important;
+  min-height: 150px !important;
+  box-sizing: border-box !important;
+  border-radius: 16px !important;
+  box-shadow: var(--jr-fp-shadow) !important;
+}
+
+.my-livestock-records-section>div:last-child>div[style*="borderRadius"] {
+  box-sizing: border-box !important;
+}

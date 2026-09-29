@@ -1,0 +1,729 @@
+/* ============================================================
+   JEEVRAKSHA FARMER UI — UNIFIED VISUAL SYSTEM
+   Shared by Farmer dashboard, livestock, reports, mortality,
+   health records, vaccination, veterinary assistance, profile
+   and alerts. AMU / MRL content is intentionally not targeted.
+   ============================================================ */
+
+:root {
+  --farmer-green: #00a651;
+  --farmer-green-dark: #008f46;
+  --farmer-green-soft: #ecfdf5;
+  --farmer-green-border: #b7ead0;
+  --farmer-ink: #102a43;
+  --farmer-muted: #64748b;
+  --farmer-bg: #f4f8f6;
+  --farmer-card: #ffffff;
+  --farmer-border: #dce7e2;
+  --farmer-border-soft: #e9f0ed;
+  --farmer-shadow: 0 8px 28px rgba(15, 23, 42, 0.055);
+  --farmer-shadow-hover: 0 14px 34px rgba(15, 23, 42, 0.09);
+}
+
+.farmer-dashboard-layout {
+  min-height: 100vh;
+  background: var(--farmer-bg) !important;
+}
+
+.farmer-main-content {
+  min-width: 0;
+  padding: 28px 34px 44px !important;
+  background: var(--farmer-bg) !important;
+}
+
+.farmer-main-content > * {
+  max-width: 1480px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---------- Shared page width / headers ---------- */
+.farmer-top-header,
+.health-header-card,
+.vaccination-header-card,
+.mortality-header-card,
+.vet-hero-header-card {
+  background: var(--farmer-card) !important;
+  border: 1px solid var(--farmer-border) !important;
+  border-radius: 20px !important;
+  box-shadow: var(--farmer-shadow) !important;
+}
+
+.farmer-top-header {
+  padding: 20px 24px !important;
+  margin-bottom: 22px !important;
+}
+
+.farmer-header-title,
+.health-header-title,
+.mortality-header-title,
+.vaccination-header-title,
+.vet-hero-title {
+  color: var(--farmer-ink) !important;
+  font-weight: 850 !important;
+  letter-spacing: -0.025em;
+}
+
+.farmer-header-desc,
+.health-header-subtitle,
+.mortality-header-desc,
+.vaccination-header-desc,
+.vet-hero-subtitle {
+  color: var(--farmer-muted) !important;
+  line-height: 1.6 !important;
+}
+
+.vet-hero-header-card,
+.health-header-card,
+.mortality-header-card,
+.vaccination-header-card {
+  padding: 22px 26px !important;
+  margin-bottom: 24px !important;
+}
+
+.hero-icon-circle-green,
+.icon-box,
+.vet-card-icon-box,
+.hsummary-icon-box,
+.kpi-icon {
+  box-shadow: none !important;
+}
+
+.status-indicator-badge,
+.mortality-surveillance-badge,
+.vaccination-coverage-badge {
+  border-radius: 999px !important;
+  font-weight: 750 !important;
+}
+
+/* ---------- Shared cards ---------- */
+.health-card-container,
+.dash-section-wrapper,
+.vax-toolbar-card,
+.vax-records-container,
+.vax-categories-section,
+.vax-attention-card,
+.professional-profile-card,
+.emergency-banner-container,
+.profile-page-wrapper > .health-card-container,
+.alerts-page-wrapper > * {
+  border-radius: 18px;
+}
+
+.health-card-container,
+.dash-section-wrapper,
+.professional-profile-card,
+.vet-action-card,
+.vax-toolbar-card,
+.vax-records-container,
+.vax-categories-section,
+.vax-attention-card,
+.mortality-form-card,
+.mortality-step-card,
+.mortality-stepper-card,
+.report-step-card,
+.review-section-card,
+.review-case-hero-card,
+.alert-card,
+.profile-process-5grid > *,
+.profile-top-3grid > *,
+.profile-mid-4grid > *,
+.profile-bottom-4grid > * {
+  background: var(--farmer-card) !important;
+  border: 1px solid var(--farmer-border) !important;
+  box-shadow: var(--farmer-shadow) !important;
+}
+
+.health-card-container:hover,
+.dash-section-wrapper:hover,
+.professional-profile-card:hover,
+.vet-action-card:hover,
+.vax-summary-card:hover,
+.vax-categories-section:hover,
+.mortality-step-card:hover {
+  box-shadow: var(--farmer-shadow-hover) !important;
+}
+
+.dash-section-title,
+.health-card-section-heading,
+.section-title-block h3,
+.vet-card-title,
+.card-head,
+.step-card-title,
+.step-heading,
+.modal-title {
+  color: var(--farmer-ink) !important;
+}
+
+.dash-section-subtitle,
+.health-card-section-sub,
+.card-desc,
+.vet-card-desc,
+.step-card-subtitle,
+.step-subheading {
+  color: var(--farmer-muted) !important;
+}
+
+/* ---------- Dashboard ---------- */
+.farmer-summary-cards-grid {
+  gap: 18px !important;
+  margin-bottom: 24px !important;
+}
+
+.farmer-summary-cards-grid > * {
+  min-height: 150px;
+  border-radius: 18px !important;
+  border: 1px solid var(--farmer-border) !important;
+  box-shadow: var(--farmer-shadow) !important;
+}
+
+/* Dashboard inline-styled cards: keep their data, improve surfaces. */
+.farmer-main-content button:not(.farmer-nav-item):focus-visible,
+.farmer-main-content a:focus-visible,
+.farmer-main-content input:focus-visible,
+.farmer-main-content select:focus-visible,
+.farmer-main-content textarea:focus-visible {
+  outline: 3px solid rgba(0, 166, 81, 0.16) !important;
+  outline-offset: 2px;
+}
+
+/* ---------- Inputs / filters ---------- */
+.hsearch-field-input,
+.hfilter-select,
+.vax-filter-select,
+.form-input,
+.cause-textarea-field {
+  border: 1px solid #cbd9d3 !important;
+  border-radius: 11px !important;
+  background: #fff !important;
+  color: var(--farmer-ink) !important;
+  min-height: 42px;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.hsearch-field-input:focus,
+.hfilter-select:focus,
+.vax-filter-select:focus,
+.form-input:focus,
+.cause-textarea-field:focus {
+  border-color: var(--farmer-green) !important;
+  box-shadow: 0 0 0 4px rgba(0, 166, 81, .10) !important;
+}
+
+.hfilter-label,
+.form-label {
+  color: #334155 !important;
+  font-weight: 750 !important;
+}
+
+.btn-primary-green-auto,
+.btn-view-record-primary,
+.btn-primary-record-vax,
+.auth-submit-btn,
+.btn-continue-report,
+.btn-view-vax-record {
+  background: var(--farmer-green) !important;
+  border: 1px solid var(--farmer-green) !important;
+  color: #fff !important;
+  border-radius: 10px !important;
+  font-weight: 800 !important;
+  box-shadow: 0 5px 14px rgba(0, 166, 81, .16) !important;
+  transition: transform .18s ease, box-shadow .18s ease, background .18s ease !important;
+}
+
+.btn-primary-green-auto:hover,
+.btn-view-record-primary:hover,
+.btn-primary-record-vax:hover,
+.auth-submit-btn:hover,
+.btn-continue-report:hover,
+.btn-view-vax-record:hover {
+  background: var(--farmer-green-dark) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(0, 166, 81, .22) !important;
+}
+
+.btn-secondary-white-auto,
+.btn-modal-cancel,
+.btn-cancel,
+.btn-cancel-report,
+.btn-hfilter-clear,
+.btn-clear-vax-filters,
+.btn-save-draft,
+.btn-step-back {
+  background: #fff !important;
+  border: 1px solid #ccd9d4 !important;
+  color: #334155 !important;
+  border-radius: 10px !important;
+  font-weight: 750 !important;
+}
+
+.btn-secondary-white-auto:hover,
+.btn-modal-cancel:hover,
+.btn-cancel:hover,
+.btn-cancel-report:hover,
+.btn-hfilter-clear:hover,
+.btn-clear-vax-filters:hover,
+.btn-save-draft:hover,
+.btn-step-back:hover {
+  background: #f7faf8 !important;
+  border-color: #9db4aa !important;
+}
+
+/* ---------- Report issue ---------- */
+.farmer-top-header + .draft-toast,
+.draft-toast {
+  border-radius: 12px !important;
+  border: 1px solid #b7ead0 !important;
+  box-shadow: var(--farmer-shadow) !important;
+}
+
+.report-progress-container,
+.step-navigation-bar,
+.draft-actions-header {
+  border-radius: 16px !important;
+}
+
+.report-step-card {
+  border-radius: 18px !important;
+  padding: 24px !important;
+  margin-bottom: 18px !important;
+}
+
+.farmer-eyebrow,
+.step-eyebrow-tag,
+.case-lbl {
+  color: var(--farmer-green) !important;
+  font-weight: 850 !important;
+  letter-spacing: .06em;
+}
+
+.farmer-symptom-grid,
+.farmer-species-select-grid,
+.farmer-severity-grid,
+.affected-type-cards-grid,
+.symptoms-cards-grid {
+  gap: 12px !important;
+}
+
+.farmer-symptom-card,
+.farmer-option-label,
+.farmer-pill-grid > *,
+.select-card-title,
+.select-card-top {
+  border-radius: 14px !important;
+}
+
+.farmer-symptom-card {
+  border: 1px solid #d8e5df !important;
+  background: #fbfdfc !important;
+  min-height: 92px;
+  transition: transform .16s ease, border-color .16s ease, background .16s ease, box-shadow .16s ease;
+}
+
+.farmer-symptom-card:hover {
+  transform: translateY(-2px);
+  border-color: #7acda4 !important;
+  box-shadow: 0 8px 18px rgba(15,23,42,.06);
+}
+
+.farmer-symptom-card.selected {
+  background: #effbf4 !important;
+  border-color: var(--farmer-green) !important;
+  box-shadow: 0 0 0 2px rgba(0,166,81,.08) !important;
+}
+
+.farmer-info-banner,
+.farmer-danger-banner,
+.alert-card {
+  border-radius: 12px !important;
+}
+
+/* ---------- Mortality ---------- */
+.mortality-content-area {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.mortality-header-left {
+  min-width: 0;
+}
+
+.mortality-form-card,
+.mortality-step-card,
+.mortality-stepper-card {
+  border-radius: 18px !important;
+}
+
+.mortality-stepper-track {
+  gap: 10px !important;
+}
+
+.step-circle,
+.success-icon-circle,
+.success-icon-badge,
+.summary-badge-count {
+  box-shadow: none !important;
+}
+
+.symptom-icon-box,
+.select-icon-box,
+.info-panel-icon,
+.callout-icon {
+  border-radius: 12px !important;
+}
+
+.evidence-dropzone-card,
+.upload-dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  border: 2px dashed #c6dcd2 !important;
+  background: #fbfdfc !important;
+  border-radius: 16px !important;
+}
+
+.uploaded-file-card,
+.file-item-card {
+  border: 1px solid var(--farmer-border) !important;
+  border-radius: 12px !important;
+  background: #fff !important;
+}
+
+/* ---------- Health records ---------- */
+.health-records-page-wrapper {
+  width: 100%;
+}
+
+.health-summary-5cards-grid {
+  gap: 16px !important;
+}
+
+.hsummary-card {
+  border: 1px solid var(--farmer-border) !important;
+  border-radius: 16px !important;
+  box-shadow: var(--farmer-shadow) !important;
+  background: #fff !important;
+}
+
+.health-table-card-container,
+.desktop-table-container {
+  border-radius: 18px !important;
+  overflow: hidden;
+}
+
+.farmer-data-table {
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+}
+
+.farmer-data-table th {
+  background: #f5f9f7 !important;
+  color: #475569 !important;
+  font-size: 12px !important;
+  font-weight: 850 !important;
+  text-transform: uppercase;
+  letter-spacing: .045em;
+}
+
+.farmer-data-table td {
+  color: #334155 !important;
+  border-color: #edf2ef !important;
+}
+
+.table-data-row:hover {
+  background: #f9fcfa !important;
+}
+
+.rtype-badge {
+  border-radius: 999px !important;
+  font-weight: 800 !important;
+}
+
+.health-header-card {
+  display: block;
+}
+
+.modal-backdrop-overlay {
+  background: rgba(15, 23, 42, .54) !important;
+  backdrop-filter: blur(5px);
+}
+
+.modal-content-card {
+  border-radius: 20px !important;
+  border: 1px solid #dbe7e2 !important;
+  box-shadow: 0 24px 70px rgba(15,23,42,.20) !important;
+}
+
+.record-detail-animal-banner,
+.detail-field {
+  border-radius: 12px !important;
+}
+
+/* ---------- Vaccination ---------- */
+.vaccination-content-area {
+  max-width: 1480px;
+  margin: 0 auto;
+}
+
+.vax-summary-grid {
+  gap: 16px !important;
+}
+
+.vax-summary-card {
+  border: 1px solid var(--farmer-border) !important;
+  border-radius: 17px !important;
+  background: #fff !important;
+  box-shadow: var(--farmer-shadow) !important;
+}
+
+.vax-categories-grid {
+  gap: 14px !important;
+}
+
+.category-vax-card {
+  border: 1px solid var(--farmer-border) !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+.category-vax-card:hover,
+.category-vax-card.selected {
+  border-color: #70c99b !important;
+  box-shadow: 0 10px 24px rgba(15,23,42,.07) !important;
+  transform: translateY(-2px);
+}
+
+.vax-custom-table {
+  width: 100%;
+}
+
+.vax-table-wrapper {
+  border: 1px solid var(--farmer-border) !important;
+  border-radius: 16px !important;
+  overflow: hidden;
+}
+
+.vax-status-badge {
+  border-radius: 999px !important;
+  font-weight: 800 !important;
+}
+
+/* ---------- Veterinary assistance ---------- */
+.vet-page-wrapper,
+.alerts-page-wrapper,
+.profile-page-wrapper {
+  width: 100%;
+  max-width: 1480px;
+  margin: 0 auto;
+}
+
+.quick-vet-actions-4grid,
+.professionals-2grid,
+.assistance-type-selector-3grid {
+  gap: 16px !important;
+}
+
+.vet-action-card {
+  border-radius: 16px !important;
+  padding: 18px !important;
+}
+
+.vet-card-icon-box {
+  border-radius: 13px !important;
+}
+
+.prof-avatar-circle {
+  width: 52px !important;
+  height: 52px !important;
+  border-radius: 14px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0 !important;
+  background: #ecfdf5 !important;
+  border: 1px solid #b7ead0 !important;
+  color: var(--farmer-green) !important;
+}
+
+.prof-avatar-circle svg {
+  width: 25px;
+  height: 25px;
+}
+
+.success-request-banner {
+  border-radius: 14px !important;
+}
+
+/* ---------- Alerts ---------- */
+.alerts-page-wrapper > .vet-hero-header-card {
+  margin-bottom: 22px !important;
+}
+
+.alerts-page-wrapper .dash-section-wrapper,
+.alerts-page-wrapper .health-card-container {
+  margin-bottom: 20px !important;
+}
+
+.alerts-page-wrapper .alert-card {
+  border-radius: 16px !important;
+}
+
+/* ---------- Profile ---------- */
+.profile-top-3grid,
+.profile-mid-4grid,
+.profile-bottom-4grid {
+  align-items: stretch;
+}
+
+.profile-top-3grid > *,
+.profile-mid-4grid > *,
+.profile-bottom-4grid > * {
+  border-radius: 18px !important;
+  padding: 20px !important;
+}
+
+.profile-avatar-circle-lg {
+  background: #effaf4 !important;
+  border: 2px solid #79cda2 !important;
+  box-shadow: 0 8px 18px rgba(0,166,81,.10);
+}
+
+.avatar-camera-btn {
+  background: var(--farmer-green) !important;
+  border: 2px solid #fff !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,.14);
+}
+
+.profile-photo-picker {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  border: 1px solid #dce8e2;
+  border-radius: 14px;
+  background: #f8fbf9;
+}
+
+.profile-photo-picker-preview {
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #a9dfc1;
+  background: #eaf8ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #15803d;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.profile-photo-picker-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-photo-picker-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.profile-photo-picker-copy strong {
+  display: block;
+  color: var(--farmer-ink);
+  font-size: 14px;
+}
+
+.profile-photo-picker-copy span {
+  display: block;
+  color: var(--farmer-muted);
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.profile-photo-picker input[type="file"] {
+  width: 100%;
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+/* ---------- Shared responsive behavior ---------- */
+@media (max-width: 1200px) {
+  .farmer-main-content {
+    padding: 24px 22px 36px !important;
+  }
+  .profile-top-3grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+  .profile-top-3grid > :last-child {
+    grid-column: 1 / -1;
+  }
+  .profile-mid-4grid,
+  .profile-bottom-4grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+@media (max-width: 800px) {
+  .farmer-main-content {
+    padding: 18px 14px 30px !important;
+  }
+  .farmer-top-header,
+  .health-header-card,
+  .vaccination-header-card,
+  .mortality-header-card,
+  .vet-hero-header-card {
+    border-radius: 16px !important;
+    padding: 18px !important;
+  }
+  .profile-top-3grid,
+  .profile-mid-4grid,
+  .profile-bottom-4grid {
+    grid-template-columns: 1fr !important;
+  }
+  .profile-top-3grid > :last-child {
+    grid-column: auto;
+  }
+  .health-summary-5cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  .vax-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  .professionals-2grid,
+  .quick-vet-actions-4grid,
+  .assistance-type-selector-3grid {
+    grid-template-columns: 1fr !important;
+  }
+  .form-grid-2,
+  .form-grid-3 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .farmer-main-content {
+    padding: 14px 10px 26px !important;
+  }
+  .report-step-card,
+  .profile-top-3grid > *,
+  .profile-mid-4grid > *,
+  .profile-bottom-4grid > * {
+    padding: 16px !important;
+  }
+  .health-summary-5cards-grid,
+  .vax-summary-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .profile-photo-picker {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,727 @@
+/* Farmer low-literacy / touch-first UI additions. Farmer pages only. */
+.farmer-friendly-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(15, 23, 42, .48);
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    overflow: auto
+}
+
+.farmer-friendly-modal {
+    width: min(820px, 100%);
+    max-height: 94vh;
+    overflow: auto;
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 28px 80px rgba(15, 23, 42, .24);
+    border: 1px solid #dbe8e1
+}
+
+.farmer-friendly-modal-header {
+    padding: 24px 26px 18px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid #edf3f0
+}
+
+.farmer-friendly-modal-header h2 {
+    margin: 5px 0 4px;
+    color: #102a43;
+    font-size: 26px
+}
+
+.farmer-friendly-modal-header p {
+    margin: 0;
+    color: #64748b
+}
+
+.farmer-eyebrow {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .12em;
+    color: #059669
+}
+
+.farmer-icon-close {
+    border: 0;
+    background: #f1f5f3;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-size: 24px;
+    color: #36506a;
+    cursor: pointer
+}
+
+.farmer-form-section {
+    padding: 22px 26px;
+    border-bottom: 1px solid #edf3f0
+}
+
+.farmer-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px
+}
+
+.farmer-step-number {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: #e8f7ef;
+    color: #059669;
+    font-weight: 800
+}
+
+.farmer-section-heading strong {
+    display: block;
+    color: #102a43;
+    font-size: 16px
+}
+
+.farmer-section-heading small {
+    display: block;
+    color: #64748b;
+    margin-top: 2px
+}
+
+.farmer-choice-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px
+}
+
+.farmer-choice-card {
+    position: relative;
+    border: 1px solid #dce8e2;
+    background: #fff;
+    border-radius: 16px;
+    padding: 14px 10px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    min-height: 112px;
+    text-align: center
+}
+
+.farmer-choice-card:hover,
+.farmer-choice-card.selected {
+    border-color: #059669;
+    background: #effbf5;
+    box-shadow: 0 8px 20px rgba(5, 150, 105, .09)
+}
+
+.farmer-choice-icon {
+    font-size: 34px
+}
+
+.farmer-choice-card strong {
+    font-size: 14px;
+    color: #102a43
+}
+
+.farmer-choice-card small {
+    font-size: 11px;
+    color: #64748b
+}
+
+.farmer-choice-check {
+    position: absolute;
+    right: 8px;
+    top: 8px;
+    color: #059669;
+    font-weight: 900
+}
+
+.farmer-big-input-wrap label,
+.farmer-option-label {
+    display: block;
+    font-weight: 800;
+    color: #334e68;
+    font-size: 13px;
+    margin: 0 0 8px
+}
+
+.farmer-big-input-wrap input {
+    width: 100%;
+    height: 54px;
+    border: 2px solid #dbe8e1;
+    border-radius: 14px;
+    padding: 0 16px;
+    font-size: 18px;
+    outline: none
+}
+
+.farmer-big-input-wrap input:focus {
+    border-color: #059669;
+    box-shadow: 0 0 0 4px rgba(5, 150, 105, .1)
+}
+
+.farmer-field-error {
+    display: block;
+    color: #b91c1c;
+    font-size: 12px;
+    margin-top: 6px;
+    font-weight: 700
+}
+
+.farmer-quantity-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px
+}
+
+.farmer-quantity-control button {
+    width: 58px;
+    height: 58px;
+    border: 1px solid #cfe1d8;
+    border-radius: 16px;
+    background: #f7fbf9;
+    color: #059669;
+    font-size: 30px;
+    cursor: pointer
+}
+
+.farmer-quantity-control input {
+    width: 280px;
+    height: 58px;
+    border: 1px solid #cfe1d8;
+    border-radius: 16px;
+    background: #fff;
+    color: #102a43;
+    font-size: 18px;
+    text-align: center;
+    outline: none;
+}
+
+.farmer-quantity-control input::placeholder {
+    color: #64748b;
+}
+
+.farmer-quantity-control input:focus {
+    border-color: #059669;
+    box-shadow: 0 0 0 3px rgba(5, 150, 105, .1);
+}
+
+.farmer-quantity-control span {
+    color: #64748b;
+}
+
+.farmer-pill-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 18px
+}
+
+.farmer-pill {
+    border: 1px solid #d7e5de;
+    background: #fff;
+    border-radius: 999px;
+    padding: 11px 15px;
+    color: #36506a;
+    font-weight: 700;
+    cursor: pointer
+}
+
+.farmer-pill:hover,
+.farmer-pill.selected {
+    border-color: #059669;
+    background: #eaf8f0;
+    color: #047857
+}
+
+.farmer-pill-grid.two .farmer-pill {
+    flex: 1;
+    min-width: 140px
+}
+
+.farmer-status-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px
+}
+
+.farmer-status-card {
+    border: 1px solid #dbe8e1;
+    background: #fff;
+    border-radius: 14px;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    color: #334e68
+}
+
+.farmer-status-card.selected {
+    border-color: #059669;
+    background: #effbf5;
+    color: #047857
+}
+
+.farmer-friendly-modal-footer {
+    padding: 18px 26px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    background: #fbfdfc;
+    position: sticky;
+    bottom: 0
+}
+
+.farmer-primary-button,
+.farmer-secondary-button {
+    border-radius: 12px;
+    padding: 12px 18px;
+    font-weight: 800;
+    cursor: pointer;
+    border: 1px solid transparent
+}
+
+.farmer-primary-button {
+    background: #059669;
+    color: #fff;
+    box-shadow: 0 8px 18px rgba(5, 150, 105, .16)
+}
+
+.farmer-primary-button:hover {
+    background: #047857
+}
+
+.farmer-primary-button:disabled {
+    opacity: .65;
+    cursor: wait
+}
+
+.farmer-primary-button.small {
+    padding: 10px 14px
+}
+
+.farmer-secondary-button {
+    background: #fff;
+    color: #36506a;
+    border-color: #d7e5de
+}
+
+.farmer-inline-error,
+.farmer-danger-banner {
+    margin: 14px 26px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: #fff1f2;
+    color: #991b1b;
+    border: 1px solid #fecdd3;
+    font-weight: 700
+}
+
+.farmer-report-friendly-card {
+    border-radius: 20px;
+    border: 1px solid #dce8e2;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .04)
+}
+
+.farmer-report-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px
+}
+
+.farmer-report-title-row h2 {
+    margin: 5px 0
+}
+
+.farmer-tap-hint {
+    background: #eaf8f0;
+    color: #047857;
+    padding: 8px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 800;
+    white-space: nowrap
+}
+
+.farmer-report-mode-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 18px
+}
+
+.farmer-report-mode {
+    border: 1px solid #dbe8e1;
+    background: #fff;
+    border-radius: 16px;
+    padding: 16px;
+    text-align: left;
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 10px;
+    align-items: center
+}
+
+.farmer-report-mode span {
+    grid-row: span 2;
+    font-size: 30px
+}
+
+.farmer-report-mode strong {
+    color: #102a43
+}
+
+.farmer-report-mode small {
+    color: #64748b;
+    margin-top: 3px
+}
+
+.farmer-report-mode.selected {
+    border-color: #059669;
+    background: #effbf5;
+    box-shadow: 0 8px 20px rgba(5, 150, 105, .08)
+}
+
+.farmer-species-select-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px
+}
+
+.farmer-species-select-card {
+    position: relative;
+    border: 1px solid #dbe8e1;
+    background: #fff;
+    border-radius: 14px;
+    padding: 13px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: #102a43
+}
+
+.farmer-species-select-card span {
+    font-size: 30px
+}
+
+.farmer-species-select-card b {
+    position: absolute;
+    top: 7px;
+    right: 9px;
+    color: #059669
+}
+
+.farmer-species-select-card.selected {
+    border-color: #059669;
+    background: #effbf5
+}
+
+.farmer-selector-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px
+}
+
+.farmer-selector-heading>span {
+    background: #f1f7f4;
+    color: #047857;
+    border-radius: 999px;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: 800
+}
+
+.farmer-selector-heading small {
+    display: block;
+    color: #64748b
+}
+
+.farmer-animal-choice-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px
+}
+
+.farmer-animal-choice {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+    border: 1px solid #dbe8e1;
+    background: #fff;
+    border-radius: 15px;
+    padding: 13px;
+    cursor: pointer
+}
+
+.farmer-animal-choice.selected {
+    border-color: #059669;
+    background: #effbf5
+}
+
+.farmer-animal-choice-icon {
+    font-size: 30px
+}
+
+.farmer-animal-choice-main {
+    flex: 1
+}
+
+.farmer-animal-choice-main strong {
+    display: block;
+    color: #102a43
+}
+
+.farmer-animal-choice-main small {
+    display: block;
+    color: #64748b;
+    margin-top: 3px
+}
+
+.farmer-animal-choice-check {
+    font-size: 22px;
+    color: #059669;
+    font-weight: 900
+}
+
+.farmer-empty-selection {
+    text-align: center;
+    border: 1px dashed #cfe1d8;
+    border-radius: 16px;
+    padding: 24px
+}
+
+.farmer-empty-selection>span {
+    font-size: 38px
+}
+
+.farmer-empty-selection strong {
+    display: block;
+    color: #102a43;
+    margin-top: 6px
+}
+
+.farmer-empty-selection p {
+    color: #64748b;
+    font-size: 13px
+}
+
+.farmer-selected-group-banner {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 16px;
+    border-radius: 14px;
+    background: #effbf5;
+    border: 1px solid #ccebdd
+}
+
+.farmer-selected-group-banner>span {
+    font-size: 30px
+}
+
+.farmer-selected-group-banner strong {
+    display: block;
+    color: #047857
+}
+
+.farmer-selected-group-banner small {
+    color: #64748b
+}
+
+.farmer-symptom-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 11px;
+    margin-top: 18px
+}
+
+.farmer-symptom-card {
+    position: relative;
+    min-height: 108px;
+    border: 1px solid #dbe8e1;
+    background: #fff;
+    border-radius: 16px;
+    padding: 15px;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+.farmer-symptom-card span {
+    font-size: 30px
+}
+
+.farmer-symptom-card strong {
+    color: #102a43;
+    font-size: 14px
+}
+
+.farmer-symptom-card b {
+    position: absolute;
+    right: 10px;
+    top: 8px;
+    color: #059669;
+    font-size: 18px
+}
+
+.farmer-symptom-card.selected {
+    border-color: #059669;
+    background: #effbf5;
+    box-shadow: 0 7px 18px rgba(5, 150, 105, .08)
+}
+
+.farmer-info-banner {
+    margin-top: 16px;
+    display: flex;
+    gap: 9px;
+    align-items: flex-start;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: #f1f7ff;
+    color: #36506a;
+    font-size: 12px
+}
+
+.farmer-optional-note {
+    margin-top: 16px;
+    padding: 13px;
+    border-radius: 12px;
+    background: #f8fafc;
+    color: #475569;
+    font-size: 12px
+}
+
+.farmer-optional-note input,
+.farmer-optional-note textarea {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    border: 1px solid #dbe8e1;
+    border-radius: 10px;
+    padding: 10px;
+    font: inherit
+}
+
+.farmer-severity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px
+}
+
+.farmer-severity-card {
+    border: 1px solid #dbe8e1;
+    background: #fff;
+    border-radius: 15px;
+    padding: 16px;
+    text-align: left;
+    cursor: pointer
+}
+
+.farmer-severity-card span {
+    font-size: 24px
+}
+
+.farmer-severity-card strong,
+.farmer-severity-card small {
+    display: block
+}
+
+.farmer-severity-card strong {
+    color: #102a43;
+    margin-top: 6px
+}
+
+.farmer-severity-card small {
+    color: #64748b;
+    margin-top: 3px
+}
+
+.farmer-severity-card.selected {
+    border-color: #059669;
+    background: #effbf5
+}
+
+.farmer-hidden-date {
+    margin: 0 0 16px;
+    border: 1px solid #dbe8e1;
+    border-radius: 10px;
+    padding: 8px
+}
+
+.farmer-danger-banner {
+    margin: 14px 0
+}
+
+.farmer-report-friendly-card .step-divider {
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px solid #edf3f0
+}
+
+@media(max-width:760px) {
+
+    .farmer-choice-grid,
+    .farmer-species-select-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .farmer-report-mode-grid,
+    .farmer-symptom-grid,
+    .farmer-severity-grid {
+        grid-template-columns: 1fr
+    }
+
+    .farmer-animal-choice-grid {
+        grid-template-columns: 1fr
+    }
+
+    .farmer-report-title-row {
+        flex-direction: column
+    }
+
+    .farmer-tap-hint {
+        white-space: normal
+    }
+
+    .farmer-friendly-modal {
+        max-height: 96vh
+    }
+
+    .farmer-status-grid {
+        grid-template-columns: 1fr
+    }
+
+    .farmer-friendly-modal-header,
+    .farmer-form-section {
+        padding-left: 18px;
+        padding-right: 18px
+    }
+
+    .farmer-friendly-modal-footer {
+        padding: 14px 18px
+    }
+
+    .farmer-primary-button,
+    .farmer-secondary-button {
+        flex: 1
+    }
+}

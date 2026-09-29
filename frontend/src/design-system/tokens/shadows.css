@@ -1,0 +1,16 @@
+/**
+ * JeevRaksha shadow tokens — subtle, professional elevation
+ */
+:root {
+  --jr-shadow-xs: 0 1px 2px rgba(16, 42, 67, 0.04);
+  --jr-shadow-sm: 0 2px 8px rgba(16, 42, 67, 0.05);
+  --jr-shadow-md: 0 4px 16px rgba(16, 42, 67, 0.07);
+  --jr-shadow-lg: 0 8px 24px rgba(16, 42, 67, 0.08);
+  --jr-shadow-xl: 0 16px 40px rgba(16, 42, 67, 0.1);
+
+  --jr-shadow-focus: 0 0 0 3px var(--jr-color-focus-ring);
+
+  /* Legacy aliases */
+  --jr-shadow: var(--jr-shadow-lg);
+  --shadow-sm: var(--jr-shadow-xs);
+}

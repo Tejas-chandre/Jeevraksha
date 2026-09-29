@@ -1,0 +1,6 @@
+.dash-container:has(.dash-nav-item[href*="/system"]) .stat-card {
+  border: 1px solid #DDE7E3;
+}
+.dash-container:has(.dash-nav-item[href*="/system"]) .dash-nav-item.active {
+  background: #00A651;
+}

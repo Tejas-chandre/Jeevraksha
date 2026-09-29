@@ -1,0 +1,7 @@
+villages.db
+__pycache__/
+*.pyc
+.venv/
+dataset/
+combined_all_states.csv
+combined_all_states.xlsx

@@ -1,0 +1,32 @@
+{
+  "project": "JeevRaksha IoT Simulator",
+  "phase": 1,
+  "species": [
+    "Cattle",
+    "Buffalo",
+    "Goat",
+    "Sheep",
+    "Poultry"
+  ],
+  "mammalSensors": [
+    "temperature",
+    "heartRate",
+    "movement"
+  ],
+  "poultrySensors": [
+    "temperature"
+  ],
+  "hardwareClasses": {
+    "large_neck": [
+      "Cattle",
+      "Buffalo"
+    ],
+    "small_neck": [
+      "Goat",
+      "Sheep"
+    ],
+    "poultry_temperature": [
+      "Poultry"
+    ]
+  }
+}
