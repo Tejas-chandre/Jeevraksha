@@ -4,12 +4,13 @@ const { generateOtp, normalizeMobile } = require('../utils/security');
 
 const OTP_EXPIRES_MINUTES = Number(process.env.OTP_EXPIRES_MINUTES || 5);
 const OTP_MAX_ATTEMPTS = Number(process.env.OTP_MAX_ATTEMPTS || 5);
+
 const OTP_RESEND_SECONDS = Number(
   process.env.NODE_ENV === 'production'
     ? (process.env.OTP_RESEND_SECONDS || 60)
     : 0
 );
-
+const DEMO_OTP_MODE = process.env.DEMO_OTP_MODE === 'true';
 const sendOtp = async ({ mobile, purpose, registrationPayload = null, resetUserId = null }) => {
   const normalizedMobile = normalizeMobile(mobile);
   const now = new Date();
@@ -68,10 +69,10 @@ const sendOtp = async ({ mobile, purpose, registrationPayload = null, resetUserI
     }));
   }
 
-  return {
-    expiresAt,
-    ...(process.env.NODE_ENV !== 'production' ? { devOtp: otp, developmentOtp: otp } : {}),
-  };
+ return {
+  expiresAt,
+  ...(DEMO_OTP_MODE ? { devOtp: otp, developmentOtp: otp } : {}),
+};
 };
 
 const verifyOtp = async ({ mobile, purpose, otp }) => {
