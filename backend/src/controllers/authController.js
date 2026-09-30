@@ -606,7 +606,7 @@ const requestFarmerLoginOtp = async (req, res, next) => {
     }
 
     if (normalizeRole(user.role) !== ROLES.FARMER) {
-      return failure(res, 403, `This mobile belongs to a ${user.role} account, not a farmer account.`);
+      return failure(res, 403, 'Mobile number not registered yet.');
     }
 
     if (user.status !== 'active') {
@@ -660,7 +660,7 @@ const requestDealerLoginOtp = async (req, res, next) => {
     }
 
     if (normalizeRole(user.role) !== ROLES.DEALER) {
-      return failure(res, 403, `This mobile belongs to a ${user.role} account, not a dealer account.`);
+      return failure(res, 403, 'Mobile number not registered yet.');
     }
 
     if (user.status !== 'active') {
